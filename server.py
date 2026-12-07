@@ -1079,6 +1079,206 @@ class CJClient:
 cj_client = CJClient(CJ_API_KEY)
 
 
+# ---------------------------------------------------------------------------
+# Dropshiplite (alternative supplier to CJ) — read-only MCP endpoint
+# ---------------------------------------------------------------------------
+DROPSHIPLITE_ACCESS_KEY = os.environ.get("DROPSHIPLITE_ACCESS_KEY", "")
+DROPSHIPLITE_MCP_URL    = os.environ.get("DROPSHIPLITE_MCP_URL", "https://my.dropshippinglite.com/mcp")
+
+
+class DropshipliteClient:
+    """Minimal MCP (streamable HTTP) client for Dropshiplite's read-only AI endpoint."""
+
+    def __init__(self, url: str, access_key: str):
+        self._url = url
+        self._key = access_key
+        self._session_id: Optional[str] = None
+        self._lock = asyncio.Lock()
+        self._next_id = 0
+        self._invoice_cache: Dict[int, tuple] = {}   # id -> (fetched_at, detail)
+
+    def _headers(self) -> dict:
+        h = {
+            "Authorization": f"Bearer {self._key}",
+            "Content-Type": "application/json",
+            "Accept": "application/json, text/event-stream",
+        }
+        if self._session_id:
+            h["Mcp-Session-Id"] = self._session_id
+        return h
+
+    @staticmethod
+    def _parse(resp: httpx.Response, want_id: int) -> dict:
+        if "text/event-stream" in resp.headers.get("content-type", ""):
+            for line in resp.text.splitlines():
+                if line.startswith("data:"):
+                    try:
+                        msg = json.loads(line[5:].strip())
+                    except ValueError:
+                        continue
+                    if isinstance(msg, dict) and msg.get("id") == want_id:
+                        return msg
+            raise RuntimeError("Dropshiplite: no response in event stream.")
+        return resp.json()
+
+    async def _rpc(self, client: httpx.AsyncClient, method: str, params: dict) -> dict:
+        self._next_id += 1
+        rid = self._next_id
+        resp = await client.post(self._url, headers=self._headers(),
+                                 json={"jsonrpc": "2.0", "id": rid, "method": method, "params": params},
+                                 timeout=60.0)
+        if resp.status_code in (401, 403):
+            raise RuntimeError("Dropshiplite rejected the access key (check DROPSHIPLITE_ACCESS_KEY).")
+        resp.raise_for_status()
+        if resp.headers.get("mcp-session-id"):
+            self._session_id = resp.headers["mcp-session-id"]
+        msg = self._parse(resp, rid)
+        if msg.get("error"):
+            raise RuntimeError(f"Dropshiplite {method} error: {msg['error']}")
+        return msg.get("result") or {}
+
+    async def _initialize(self, client: httpx.AsyncClient) -> None:
+        self._session_id = None
+        await self._rpc(client, "initialize", {
+            "protocolVersion": "2025-03-26",
+            "capabilities": {},
+            "clientInfo": {"name": "shopify-mcp-profit", "version": "1.0"},
+        })
+        await client.post(self._url, headers=self._headers(),
+                          json={"jsonrpc": "2.0", "method": "notifications/initialized"}, timeout=30.0)
+
+    async def call(self, tool: str, arguments: Optional[dict] = None) -> Any:
+        if not self._key:
+            raise RuntimeError("Missing DROPSHIPLITE_ACCESS_KEY environment variable.")
+        async with self._lock:
+            async with httpx.AsyncClient(follow_redirects=True) as client:
+                for attempt in range(2):
+                    try:
+                        if not self._session_id or attempt:
+                            await self._initialize(client)
+                        result = await self._rpc(client, "tools/call", {"name": tool, "arguments": arguments or {}})
+                        break
+                    except (httpx.HTTPStatusError, RuntimeError) as e:
+                        # Expired session: re-initialise once.
+                        if attempt or "access key" in str(e):
+                            raise
+        if result.get("isError"):
+            text = " ".join(c.get("text", "") for c in result.get("content") or [])
+            raise RuntimeError(f"Dropshiplite tool {tool} failed: {text[:300]}")
+        if isinstance(result.get("structuredContent"), dict):
+            return result["structuredContent"]
+        text = "".join(c.get("text", "") for c in result.get("content") or [] if c.get("type") == "text")
+        try:
+            return json.loads(text)
+        except ValueError:
+            return {"text": text}
+
+    async def invoice(self, invoice_id: int) -> dict:
+        cached = self._invoice_cache.get(invoice_id)
+        if cached and time.time() - cached[0] < 3600:
+            return cached[1]
+        detail = await self.call("invoices_get", {"id": invoice_id})
+        self._invoice_cache[invoice_id] = (time.time(), detail)
+        return detail
+
+
+dsl_client = DropshipliteClient(DROPSHIPLITE_MCP_URL, DROPSHIPLITE_ACCESS_KEY)
+
+
+async def _dsl_paged(tool: str, args: dict, key: str, max_pages: int = 20) -> List[dict]:
+    rows: List[dict] = []
+    for page in range(1, max_pages + 1):
+        data = await dsl_client.call(tool, {**args, "page": page, "per_page": 100})
+        batch = (data or {}).get(key) or []
+        rows.extend(batch)
+        total = (data or {}).get("total_count")
+        if not batch or len(batch) < 100 or (total is not None and len(rows) >= int(total)):
+            break
+    return rows
+
+
+async def _dsl_costs_for(order_keys: set, first_day: str, last_day: str) -> Dict[str, dict]:
+    """Dropshiplite cost per Shopify order (USD), in the same shape as a CJ order row.
+    Invoiced orders use the invoice package amounts (the billed truth); orders not yet invoiced
+    fall back to the quote on the Dropshiplite order (margin_total_cost)."""
+    from datetime import date, timedelta
+    d0 = date.fromisoformat(first_day) - timedelta(days=1)
+    d1 = date.fromisoformat(last_day) + timedelta(days=4)
+    found: Dict[str, dict] = {}
+
+    invoices = await _dsl_paged("invoices_list", {"start_date": d0.isoformat(), "end_date": d1.isoformat()}, "orders")
+    for inv in invoices:
+        if inv.get("cancel_paid_at") or not inv.get("id"):
+            continue
+        detail = await dsl_client.invoice(int(inv["id"]))
+        for pkg in (detail or {}).get("packages") or []:
+            names = [n for n in str(pkg.get("store_order_names") or "").replace(";", ",").split(",") if n.strip()]
+            keys = [_order_key(n) for n in names]
+            keys = [k for k in keys if k in order_keys]
+            if not keys:
+                continue
+            share = 1 / len(names)
+            for k in keys:
+                row = found.setdefault(k, {"productAmount": 0.0, "postageAmount": 0.0, "orderAmount": 0.0,
+                                           "orderStatus": inv.get("financial_status"), "logisticName": pkg.get("carrier"),
+                                           "source": "invoice", "invoice_number": inv.get("invoice_number")})
+                row["productAmount"] += _to_float(pkg.get("item_cost")) * share
+                row["postageAmount"] += _to_float(pkg.get("shipping_cost")) * share
+                row["orderAmount"] += _to_float(pkg.get("total_cost")) * share
+
+    if not order_keys <= set(found):
+        lines = await _dsl_paged("orders_list", {"start_date": d0.isoformat(), "end_date": d1.isoformat()}, "orders")
+        quotes: Dict[str, dict] = {}
+        for li in lines:
+            k = _order_key(li.get("source_order_name") or li.get("source_order_number"))
+            if k not in order_keys or k in found:
+                continue
+            q = quotes.setdefault(k, {"productAmount": 0.0, "postageAmount": 0.0, "orderAmount": 0.0,
+                                      "orderStatus": "quote", "logisticName": None, "source": "order quote"})
+            q["productAmount"] += _to_float(li.get("total_item_cost"))
+            q["postageAmount"] += _to_float(li.get("shipping_cost"))
+            q["orderAmount"] += _to_float(li.get("margin_total_cost"))
+            q["logisticName"] = q["logisticName"] or li.get("shipping_provider")
+        for k, q in quotes.items():
+            if q["orderAmount"] or q["productAmount"] or q["postageAmount"]:
+                found[k] = q
+    return found
+
+
+@mcp.tool(
+    name="dropshiplite_summary",
+    annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def dropshiplite_summary() -> str:
+    """Dropshiplite account summary: wallet balance, inventory balance, unpaid invoices (count and amount)."""
+    try:
+        return _fmt(await dsl_client.call("dashboard_summary"))
+    except Exception as e:
+        return _error(e)
+
+
+async def _supplier_costs(orders: List[dict], start, end, currency: str, rate_day: str,
+                          warnings: List[str], cj_pages: int = CJ_MAX_PAGES) -> tuple:
+    """Supplier costs per order key (CJ or Dropshiplite) and the USD→shop rate."""
+    from datetime import timedelta
+    if not orders:
+        return {}, 1.0
+    keys = {_order_key(o.get("order_number") or o.get("name")) for o in orders}
+    if CJ_API_KEY:
+        oldest = (start - timedelta(days=3)).date().isoformat()
+        costs = await _cj_costs_for(keys, oldest, max_pages=cj_pages)
+    elif DROPSHIPLITE_ACCESS_KEY:
+        last = (end - timedelta(seconds=1)).date().isoformat()
+        costs = await _dsl_costs_for(keys, start.date().isoformat(), last)
+        quoted = sum(1 for c in costs.values() if c.get("source") == "order quote")
+        if quoted:
+            warnings.append(f"{quoted} order(s) not invoiced by Dropshiplite yet — their cost uses the Dropshiplite quote.")
+    else:
+        warnings.append("No supplier key set (CJ_API_KEY or DROPSHIPLITE_ACCESS_KEY) — product costs are 0, profit is overstated.")
+        return {}, 1.0
+    return costs, await _usd_rate(currency, rate_day)
+
+
 def _to_float(value: Any) -> float:
     try:
         return float(value or 0)
@@ -1546,16 +1746,7 @@ async def daily_profit_report(params: DailyProfitInput) -> str:
 
         warnings: List[str] = []
         _fx_warnings.clear()
-        cj_orders: Dict[str, dict] = {}
-        usd_rate = 1.0
-        if orders:
-            if CJ_API_KEY:
-                keys = {_order_key(o.get("order_number") or o.get("name")) for o in orders}
-                oldest = (start - timedelta(days=3)).date().isoformat()
-                cj_orders = await _cj_costs_for(keys, oldest)
-                usd_rate = await _usd_rate(currency, day)
-            else:
-                warnings.append("CJ_API_KEY not set — CJ costs are 0, profit is overstated.")
+        cj_orders, usd_rate = await _supplier_costs(orders, start, end, currency, day, warnings)
 
         ad_spend = params.ad_spend
         ad_info: Dict[str, Any] = {"ad_spend_source": "parameter (shop currency)"}
@@ -1660,16 +1851,8 @@ async def profit_report_range(params: ProfitRangeInput) -> str:
 
         warnings: List[str] = []
         _fx_warnings.clear()
-        cj_orders: Dict[str, dict] = {}
-        usd_rate = 1.0
-        if orders:
-            if CJ_API_KEY:
-                keys = {_order_key(o.get("order_number") or o.get("name")) for o in orders}
-                oldest = (start - timedelta(days=3)).date().isoformat()
-                cj_orders = await _cj_costs_for(keys, oldest, max_pages=CJ_MAX_PAGES * 3)
-                usd_rate = await _usd_rate(currency, rate_day)
-            else:
-                warnings.append("CJ_API_KEY not set — CJ costs are 0, profit is overstated.")
+        cj_orders, usd_rate = await _supplier_costs(orders, start, end, currency, rate_day, warnings,
+                                                    cj_pages=CJ_MAX_PAGES * 3)
 
         try:
             spend_by_day = await _google_ads_spend_by_day()
