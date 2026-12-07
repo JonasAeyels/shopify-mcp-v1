@@ -291,6 +291,7 @@ Example prompts: *"Wat was mijn winst en ROAS gisteren?"* · *"Geef het winstrap
 | `GOOGLE_ADS_CURRENCY` | No | shop currency | Google Ads account currency (e.g. `EUR`), converted to shop currency |
 | `ESTIMATED_COGS_PERCENT` | No | — | Fallback CJ cost as % of revenue for orders CJ has not priced yet |
 | `CJ_MAX_PAGES` | No | `20` | Max pages of recent CJ orders scanned per report |
+| `SUPPLIER_NAME` | No | `CJ` | Supplier name in the profit reports (e.g. `NSDL`): renames `cj_*` fields and warnings, data still comes from CJ |
 
 *Either `SHOPIFY_ACCESS_TOKEN` **or** `SHOPIFY_CLIENT_ID` + `SHOPIFY_CLIENT_SECRET` is required.
 

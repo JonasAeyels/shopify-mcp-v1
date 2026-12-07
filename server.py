@@ -1005,6 +1005,34 @@ GOOGLE_ADS_SPEND_CSV_URL = os.environ.get("GOOGLE_ADS_SPEND_CSV_URL", "")
 ESTIMATED_COGS_PERCENT  = os.environ.get("ESTIMATED_COGS_PERCENT", "")  # fallback when CJ has no price yet
 MEDIA_BUYER_FEE_PERCENT = _num(os.environ.get("MEDIA_BUYER_FEE_PERCENT", "0")) or 0.0  # fee on top of ad spend
 
+# Name shown for the supplier in the profit reports (e.g. "NSDL" when an agent bills via the CJ account).
+# Renames the cj_* output keys and "CJ" in warnings; the data source stays the same.
+SUPPLIER_NAME           = os.environ.get("SUPPLIER_NAME", "").strip() or "CJ"
+
+
+def _supplier_label(data: Any) -> Any:
+    """Show SUPPLIER_NAME instead of CJ in a profit report (keys cj_* and warning texts)."""
+    if SUPPLIER_NAME == "CJ":
+        return data
+    import re
+    prefix = re.sub(r"[^a-z0-9]+", "_", SUPPLIER_NAME.lower()).strip("_") + "_"
+
+    def text(v: str) -> str:
+        return re.sub(r"\bCJ\b", SUPPLIER_NAME, v)
+
+    def walk(v: Any, key: str = "") -> Any:
+        if isinstance(v, dict):
+            if key.endswith("amount_fields"):   # raw API fields, keep as-is
+                return v
+            return {(prefix + k[3:] if k.startswith("cj_") else k): walk(x, k) for k, x in v.items()}
+        if isinstance(v, list):
+            return [walk(x, key) for x in v]
+        if isinstance(v, str) and key in ("warnings", "cj_estimate_basis"):
+            return text(v)
+        return v
+
+    return walk(data)
+
 
 class CJClient:
     """Minimal CJ Dropshipping API 2.0 client. Caches the access token (valid ~15 days)."""
@@ -1593,14 +1621,14 @@ async def daily_profit_report(params: DailyProfitInput) -> str:
         if not params.include_orders:
             report.pop("order_details")
 
-        return _fmt({
+        return _fmt(_supplier_label({
             "date": day,
             "currency": currency,
             "usd_to_shop_rate": round(usd_rate, 4),
             **ad_info,
             **report,
             "warnings": warnings + _fx_warnings,
-        })
+        }))
     except Exception as e:
         return _error(e)
 
@@ -1760,7 +1788,7 @@ async def profit_report_range(params: ProfitRangeInput) -> str:
             out["products"] = _product_breakdown(orders, all_orders)
         if params.include_days:
             out["days"] = days
-        return _fmt(out)
+        return _fmt(_supplier_label(out))
     except Exception as e:
         return _error(e)
 
