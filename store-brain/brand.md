@@ -23,3 +23,7 @@
 ## Naam & identiteit
 - Werknaam: **Foxistore = tijdelijk** (voor review door derde). Definitieve naam komt vóór launch, pas ná de review.
 - Bouwregel: merknaam/logo/domein moeten in één keer te vervangen zijn (niet hardcoden).
+
+## Kleurregels (eigenaar, 11/12)
+- **Geen zwart** als achtergrondkleur (geen enkele competitor doet dit). Donkerste vlakken = warme zand/kaki (#CCC2A7) of donkerbruin (#3B3029) spaarzaam.
+- Opeenvolgende secties nooit dezelfde achtergrondkleur; footer altijd duidelijk anders dan de laatste homepage-sectie.

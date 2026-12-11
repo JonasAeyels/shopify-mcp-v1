@@ -89,3 +89,7 @@
 
 ## 2026-12-11 — Footer donker voor meer kleurvariatie
 - Eigenaar: footer had dezelfde kleur als de voordelenbalk erboven → geen verschil tussen homepage en footer; "er moet meer kleurvariatie zijn". Footer → schema 4 (bijna-zwart #1C1A17, crème tekst). Regel: opeenvolgende secties nooit dezelfde achtergrondkleur; footer altijd duidelijk anders.
+
+## 2026-12-11 — Geen zwart: footer en aankondigingsbalk in zandkleur
+- Eigenaar: "je gaat toch geen zwart gebruiken? Dat heb je bij geen enkele competitor gezien." Gecontroleerd: Aurélien-footer = warme zand #CCC2A7 met witte tekst; Luca Faloni = lichte accentkleur.
+- Kleurschema 4 aangepast van bijna-zwart naar zand #CCC2A7 (witte tekst) → footer, aankondigingsbalk en sale-badge niet meer zwart. Regel opgeslagen in brand.md.

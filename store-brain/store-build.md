@@ -17,7 +17,7 @@
 - **Werkthema: "BRAND BUILD (werkversie)"** = kopie van Dawn, gid://shopify/OnlineStoreTheme/214729490762, NIET gepubliceerd. Preview: Admin → Online Store → Thema's → BRAND BUILD → Voorbeeld.
 
 ### Basisstijl (stap 1, 11/12 — toegepast op werkthema)
-- Kleurschema's: 1 = crème #F7F4EE + bijna-zwart #1C1A17 (standaard); 2 = licht steen #EFEAE1; 3 = taupe #8A7B6A met crème tekst; 4 = bijna-zwart met crème tekst; 5 = donkerbruin #3B3029.
+- Kleurschema's: 1 = crème #F7F4EE + bijna-zwart #1C1A17 (standaard); 2 = licht steen #EFEAE1; 3 = taupe #8A7B6A met crème tekst; 4 = warme zand/kaki #CCC2A7 met witte tekst (zoals Aurélien-footer; was eerst bijna-zwart); 5 = donkerbruin #3B3029.
 - Lettertypes: titels **Cormorant** (serif, gewicht 500, schaal 115%), tekst **Jost** (strakke sans).
 - Knoppen, variant-knopjes, invoervelden, badges: rechthoekig (radius 0). Knop = bijna-zwart met crème tekst.
 - Paginabreedte 1400px, sectie-ruimte 40px, productgrid 16/32px witruimte, kaarten op crème zonder rand/schaduw.
@@ -25,10 +25,10 @@
 - Logo/naam nog niet ingesteld (tijdelijke naam) → later in theme-instellingen, op één plek.
 
 ### Globale elementen (stap 2, 11/12 — toegepast op werkthema)
-- **Aankondigingsbalk** (donker schema 4, roteert elke 5 s): "Complimentary shipping on orders over €300" (link verzendbeleid) · "Worldwide delivery · Pay in your local currency" · "Timeless menswear, made to last". Geen retourbelofte zolang retourbeleid open is.
+- **Aankondigingsbalk** (zandkleur schema 4, roteert elke 5 s): "Complimentary shipping on orders over €300" (link verzendbeleid) · "Worldwide delivery · Pay in your local currency" · "Timeless menswear, made to last". Geen retourbelofte zolang retourbeleid open is.
 - **Header:** logo/naam gecentreerd bovenaan, menu `brand-main-menu` eronder, land/valuta-kiezer aan, taalkiezer uit (alleen Engels), sticky bij omhoog scrollen.
 - **Hoofdmenu `brand-main-menu`:** Shirts · Polos · Knitwear · Trousers · Loafers · The Looks · About.
-- **Footer** (donker: bijna-zwart met crème tekst, schema 4 — sinds 11/12, eerst schema 2): kolom Shop (`brand-footer-shop`), kolom Customer care (`brand-footer-care`: Contact, FAQ, Shipping, Returns, Track your order), kolom "The house" (korte merktekst zonder merknaam), nieuwsbrief "Be the first to discover new arrivals" (geen korting), land/valuta-kiezer, betaaliconen, policies.
+- **Footer** (warme zandkleur #CCC2A7 met witte tekst, schema 4): kolom Shop (`brand-footer-shop`), kolom Customer care (`brand-footer-care`: Contact, FAQ, Shipping, Returns, Track your order), kolom "The house" (korte merktekst zonder merknaam), nieuwsbrief "Be the first to discover new arrivals" (geen korting), land/valuta-kiezer, betaaliconen, policies.
 - Merknaam nergens hardcoded in teksten → naamswissel = alleen winkelnaam/logo aanpassen.
 - **Nieuwe collecties** (leeg, gepubliceerd op Online Store): shirts, polos, knitwear, trousers, loafers, the-looks. Oude collecties (tops, bottoms, shoes, men, women) en live menu's (main-menu, footer) ongewijzigd voor live Dawn.
 
