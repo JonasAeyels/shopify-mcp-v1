@@ -101,3 +101,8 @@
 - Eigenaar over banner met twee uitgeknipte mannen + huidige homepage: "dit is helemaal niet high ticket. We moeten echt gaan focussen op secties bouwen zoals onze concurrenten."
 - Conclusie: standaard Dawn-secties + samengestelde beelden ogen goedkoop. Aanpak voortaan: **eigen (custom) secties bouwen die de opbouw van Aurélien / Luca Faloni / Maen Donati volgen** (indeling, typografie, witruimte), i.p.v. standaard Dawn-blokken. Geen samengestelde "nep"-modelfoto's meer.
 - Start: custom sectie "Colour of the Season" (Aurélien-opbouw).
+
+## 2026-12-11 — Eerste custom sectie: Colour story (Aurélien-opbouw)
+- Gebouwd als eigen sectie (niet Dawn-standaard), exact naar Aurélien-indeling (70/30, 4 producten + grote foto, gecentreerde tekst). Vervangt de oude rich-text + productrij.
+- Knoppen globaal van bijna-zwart naar zand #CCC2A7 met witte tekst (Aurélien-stijl, eigenaar wil geen zwart).
+- Banner met twee uitgeknipte mannen verwijderd → terug naar stilleven loafers (tijdelijk tot echte fotoshoot).

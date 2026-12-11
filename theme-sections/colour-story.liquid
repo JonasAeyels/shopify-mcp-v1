@@ -1,0 +1,101 @@
+{%- comment -%}
+  Colour story — editorial section: centred text + row of product images (left 70%),
+  one tall editorial image (right 30%). Brand-neutral: no shop name hardcoded.
+{%- endcomment -%}
+{%- liquid
+  assign sid = section.id
+  assign products = section.settings.products
+-%}
+<style>
+  #cs-{{ sid }} { padding: {{ section.settings.padding_top }}px 0 {{ section.settings.padding_bottom }}px; }
+  #cs-{{ sid }} .cs-wrap { max-width: 1400px; margin: 0 auto; padding: 0 5rem; display: flex; align-items: flex-end; gap: 0; }
+  #cs-{{ sid }} .cs-left { width: 70%; display: flex; flex-direction: column; justify-content: space-between; padding-right: 2rem; }
+  #cs-{{ sid }} .cs-right { width: 30%; }
+  #cs-{{ sid }} .cs-text { text-align: center; padding: 6rem 0 7rem; max-width: 53rem; margin: 0 auto; }
+  #cs-{{ sid }} .cs-caption { font-family: var(--font-body-family); font-size: 1.1rem; letter-spacing: .28em; text-transform: uppercase; margin: 0 0 1.6rem; opacity: .75; }
+  #cs-{{ sid }} .cs-heading { margin: 0 0 2rem; font-size: clamp(3.2rem, 3.4vw, 4.6rem); line-height: 1.1; }
+  #cs-{{ sid }} .cs-body { font-size: 1.5rem; line-height: 1.8; opacity: .8; margin: 0 auto; max-width: 46rem; }
+  #cs-{{ sid }} .cs-btn { display: inline-block; margin-top: 3rem; padding: 1.3rem 3.6rem; font-size: 1.2rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none;
+    background: rgb(var(--color-button)); color: rgb(var(--color-button-text)); border: 1px solid rgb(var(--color-button)); transition: opacity .3s; }
+  #cs-{{ sid }} .cs-btn:hover { opacity: .85; }
+  #cs-{{ sid }} .cs-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  #cs-{{ sid }} .cs-item { display: block; text-decoration: none; color: inherit; }
+  #cs-{{ sid }} .cs-img { aspect-ratio: 3 / 4; overflow: hidden; background: rgba(var(--color-foreground), .04); }
+  #cs-{{ sid }} .cs-img img, #cs-{{ sid }} .cs-img svg { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s ease; }
+  #cs-{{ sid }} .cs-item:hover .cs-img img { transform: scale(1.03); }
+  #cs-{{ sid }} .cs-meta { padding-top: 1.2rem; text-align: center; font-size: 1.2rem; letter-spacing: .08em; }
+  #cs-{{ sid }} .cs-meta span { display: block; opacity: .65; margin-top: .3rem; }
+  #cs-{{ sid }} .cs-main { display: block; aspect-ratio: 3 / 4.2; overflow: hidden; background: rgba(var(--color-foreground), .04); }
+  #cs-{{ sid }} .cs-main img, #cs-{{ sid }} .cs-main svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+  @media screen and (max-width: 989px) {
+    #cs-{{ sid }} .cs-wrap { padding: 0 2rem; flex-wrap: wrap; }
+    #cs-{{ sid }} .cs-left, #cs-{{ sid }} .cs-right { width: 100%; padding: 0; }
+    #cs-{{ sid }} .cs-text { padding: 0 0 3.2rem; }
+    #cs-{{ sid }} .cs-row { grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+    #cs-{{ sid }} .cs-right { margin-top: 1.2rem; }
+  }
+</style>
+
+<div id="cs-{{ sid }}" class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="cs-wrap">
+    <div class="cs-left">
+      <div class="cs-text">
+        {%- if section.settings.caption != blank -%}<p class="cs-caption">{{ section.settings.caption }}</p>{%- endif -%}
+        {%- if section.settings.heading != blank -%}<h2 class="cs-heading">{{ section.settings.heading }}</h2>{%- endif -%}
+        {%- if section.settings.text != blank -%}<div class="cs-body">{{ section.settings.text }}</div>{%- endif -%}
+        {%- if section.settings.button_label != blank -%}
+          <a class="cs-btn" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label }}</a>
+        {%- endif -%}
+      </div>
+      <div class="cs-row">
+        {%- if products.size > 0 -%}
+          {%- for product in products limit: 4 -%}
+            <a class="cs-item" href="{{ product.url }}">
+              <div class="cs-img">
+                {%- if product.featured_media -%}
+                  {{ product.featured_media | image_url: width: 900 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 17vw, 50vw', widths: '400, 600, 900', alt: product.title }}
+                {%- else -%}{{ 'product-apparel-1' | placeholder_svg_tag }}{%- endif -%}
+              </div>
+              {%- if section.settings.show_meta -%}
+                <div class="cs-meta">{{ product.title | truncate: 34 }}<span>{{ product.price | money }}</span></div>
+              {%- endif -%}
+            </a>
+          {%- endfor -%}
+        {%- else -%}
+          {%- for i in (1..4) -%}
+            <div class="cs-item"><div class="cs-img">{{ 'product-apparel-' | append: i | placeholder_svg_tag }}</div></div>
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </div>
+    <div class="cs-right">
+      <a class="cs-main" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">
+        {%- if section.settings.main_image != blank -%}
+          {{ section.settings.main_image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 30vw, 100vw', widths: '600, 900, 1200, 1400' }}
+        {%- else -%}{{ 'lifestyle-1' | placeholder_svg_tag }}{%- endif -%}
+      </a>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Colour story",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "caption", "label": "Caption", "default": "Colour of the Season" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Midnight Navy" },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>A deep, quiet shade that brings richness to the season.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop now" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "product_list", "id": "products", "label": "Products (max 4)", "limit": 4 },
+    { "type": "checkbox", "id": "show_meta", "label": "Show product name and price", "default": false },
+    { "type": "image_picker", "id": "main_image", "label": "Large editorial image (portrait)" },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Colour scheme", "default": "scheme-1" },
+    { "type": "range", "id": "padding_top", "label": "Padding top", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 96 },
+    { "type": "range", "id": "padding_bottom", "label": "Padding bottom", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 96 }
+  ],
+  "presets": [{ "name": "Colour story" }]
+}
+{% endschema %}

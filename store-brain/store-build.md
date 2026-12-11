@@ -74,3 +74,8 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 - Color swatches in brand-stijl
 - Size charts in brand-stijl
 - Alles wat een store "brand-waardig" maakt
+
+### Custom secties (11/12) — bron ook in repo `theme-sections/`
+- **colour-story** (`sections/colour-story.liquid`): Aurélien-opbouw "Colour of the Season". Links 70%: label + titel + sfeertekst + knop gecentreerd met veel witruimte, daaronder 4 staande productfoto's (product_list). Rechts 30%: grote staande sfeerfoto (image_picker). Instelbaar in de editor. Nu: "Sand & Stone", schema 2, 4 test-producten, grote foto = studio beige broek.
+- Homepage-volgorde nu: hero (stilleven loafers, teruggezet) · New Arrivals · Shop by category · **Colour story** · Shop the Look · The House · voordelen.
+- **Knoppen** (schema 1 en 2): zandkleur #CCC2A7 met witte tekst (zoals Aurélien), niet meer zwart.
