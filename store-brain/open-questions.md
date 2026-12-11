@@ -9,6 +9,7 @@
 - [ ] Welke talen (vertalingen)?
 - [ ] Doelgroep (geslacht, leeftijd, stijl)
 - [ ] Productcategorieën en prijsrange
-- [ ] Merknaam & stijl (quiet luxury, streetwear, ...)
+- [ ] Definitieve merknaam (na review)
+- [ ] Stijl (quiet luxury, streetwear, ...)
 - [ ] Inspiratie-brands
 - [ ] Levertijden & retourbeleid

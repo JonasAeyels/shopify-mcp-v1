@@ -9,4 +9,5 @@
 - (nog in te vullen)
 
 ## Naam & identiteit
-- Werknaam: Foxistore (definitieve merknaam nog te bevestigen)
+- Werknaam: **Foxistore = tijdelijk** (voor review door derde). Definitieve naam komt vóór launch, pas ná de review.
+- Bouwregel: merknaam/logo/domein moeten in één keer te vervangen zijn (niet hardcoden).
