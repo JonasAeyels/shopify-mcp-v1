@@ -11,5 +11,5 @@
 - [ ] Productcategorieën en prijsrange
 - [ ] Definitieve merknaam (na review)
 - [ ] Stijl (quiet luxury, streetwear, ...)
-- [ ] Inspiratie-brands
+- [~] Inspiratie-brands: Suitsupply, Aurélien (+ lijst competitors volgt)
 - [ ] Levertijden & retourbeleid

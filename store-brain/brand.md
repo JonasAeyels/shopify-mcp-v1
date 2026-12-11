@@ -5,6 +5,14 @@
 - Moet aanvoelen als een echt (premium) brand, niet als een dropshipping store.
 - Inspiratie halen bij grote fashion brands voor: color swatches, size charts, productpagina's, branding-details.
 
+## Inspiratie / competitors
+- **Suitsupply** – tailoring, sterke productpagina's, maattabellen, fit-uitleg, premium fotografie.
+- **Aurélien** – old money / quiet luxury, rustige kleuren, tijdloze basics, sterke brand-story.
+- (meer competitors volgen van eigenaar)
+
+## Stijl
+- Richting: quiet luxury / old money (af te leiden uit inspiratie; te bevestigen).
+
 ## Positionering / doelgroep
 - (nog in te vullen)
 
