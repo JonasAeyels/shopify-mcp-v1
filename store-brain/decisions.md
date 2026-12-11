@@ -1,0 +1,10 @@
+# Decision log
+
+## 2026-12-11
+- Start project: high-ticket fashion store voor Foxistore. Verkoop via Meta, kleding van Chinese leverancier (hoge kwaliteit), doel hoge AOV, later opschalen naar brand.
+- Werkwijze: Claude helpt met alles (code + strategie), stelt vragen één voor één, slaat alles op in `store-brain/`. Later wordt hieruit een agent-team gebouwd.
+- Store = UK Foxistore (foxistore.com). Daar bouwen we de high-ticket store in.
+- Markten: worldwide, behalve landen in oorlog.
+- Eigenaar wil Markets + lokale valuta's aanzetten. Kan (nog) niet via de MCP: geen Markets-tools en geen `write_markets` scope. Eigenaar doet het manueel via Settings → Markets; optie: Markets-tools aan `server.py` toevoegen (GraphQL) voor het agent-team.
+- MCP server uitgebreid met GraphQL-tools: shopify_graphql (alles), list/create/update_market, list_currencies, list/enable_language. Nodig: merge naar main (Railway deploy) + scopes in de Shopify-app van UK Foxistore.
+- Nieuwe Shopify-app 'claude agent' aangemaakt in UK Foxistore voor de MCP server.

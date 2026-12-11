@@ -983,6 +983,288 @@ async def shopify_add_product_image(params: AddProductImageInput) -> str:
 
 
 # ═══════════════════════════════════════════════════════════════════════════
+# GRAPHQL — markets, currencies, languages + raw GraphQL access
+# Needs scopes: read_markets, write_markets, read_locales, write_locales
+# (and whatever a raw GraphQL query touches).
+# ═══════════════════════════════════════════════════════════════════════════
+
+# Markets moved to a new model in 2025-04; GraphQL tools use a recent version
+# independently of the REST version above.
+GRAPHQL_API_VERSION = os.environ.get("SHOPIFY_GRAPHQL_API_VERSION", "2025-10")
+
+
+async def _graphql(query: str, variables: Optional[dict] = None, _retried: bool = False) -> dict:
+    """POST a GraphQL Admin API query. Returns the full response ({data, errors, extensions})."""
+    if not SHOPIFY_STORE:
+        raise RuntimeError("Missing SHOPIFY_STORE environment variable.")
+    url     = f"https://{SHOPIFY_STORE}.myshopify.com/admin/api/{GRAPHQL_API_VERSION}/graphql.json"
+    headers = await _headers()
+    async with httpx.AsyncClient() as client:
+        resp = await client.post(
+            url, headers=headers,
+            json={"query": query, "variables": variables or {}},
+            timeout=60.0,
+        )
+        if resp.status_code == 401 and not _retried and token_manager._use_client_credentials:
+            await token_manager.force_refresh()
+            return await _graphql(query, variables, _retried=True)
+        resp.raise_for_status()
+        return resp.json()
+
+
+def _gql_result(resp: dict, key: Optional[str] = None) -> str:
+    """Format a GraphQL response: surface top-level errors and mutation userErrors."""
+    if resp.get("errors"):
+        msgs = [e.get("message", str(e)) for e in resp["errors"]]
+        hint = ""
+        if any("access" in m.lower() or "scope" in m.lower() for m in msgs):
+            hint = " — the app is probably missing an API scope (e.g. read_markets/write_markets, read_locales/write_locales)."
+        return _fmt({"errors": msgs, "hint": hint.strip(" —") or None, "data": resp.get("data")})
+    data = resp.get("data") or {}
+    if key:
+        data = data.get(key, data)
+        if isinstance(data, dict) and data.get("userErrors"):
+            return _fmt({"ok": False, "userErrors": data["userErrors"], "result": data})
+    return _fmt(data)
+
+
+MARKET_FIELDS = """
+  id name handle status type
+  conditions {
+    conditionTypes
+    regionsCondition { regions(first: 250) { nodes { id name ... on MarketRegionCountry { code } } } }
+  }
+  currencySettings { baseCurrency { currencyCode currencyName } localCurrencies roundingEnabled }
+  webPresences(first: 10) {
+    nodes { id subfolderSuffix domain { host } defaultLocale { locale } alternateLocales { locale } }
+  }
+"""
+
+
+class GraphQLInput(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    query:     str                       = Field(..., min_length=1, description="GraphQL Admin API query or mutation")
+    variables: Optional[Dict[str, Any]]  = Field(default=None, description="GraphQL variables")
+
+
+@mcp.tool(
+    name="shopify_graphql",
+    annotations={"readOnlyHint": False, "destructiveHint": True, "idempotentHint": False, "openWorldHint": True},
+)
+async def shopify_graphql(params: GraphQLInput) -> str:
+    """Run any Shopify Admin GraphQL query or mutation (API version from SHOPIFY_GRAPHQL_API_VERSION,
+    default 2025-10). Use for anything the dedicated tools don't cover: translations, metafields,
+    metaobjects, themes, pages, menus, discounts, etc. Returns the raw response incl. errors."""
+    try:
+        return _fmt(await _graphql(params.query, params.variables))
+    except Exception as e:
+        return _error(e)
+
+
+@mcp.tool(
+    name="shopify_list_markets",
+    annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def shopify_list_markets(params: EmptyInput) -> str:
+    """List all markets with their countries, currency settings and web presences (domains/languages)."""
+    try:
+        q = f"query {{ markets(first: 50) {{ nodes {{ {MARKET_FIELDS} }} }} }}"
+        return _gql_result(await _graphql(q), "markets")
+    except Exception as e:
+        return _error(e)
+
+
+async def _all_country_codes() -> List[str]:
+    resp = await _graphql('query { __type(name: "CountryCode") { enumValues { name } } }')
+    values = (((resp.get("data") or {}).get("__type") or {}).get("enumValues")) or []
+    return [v["name"] for v in values if v["name"] != "ZZ"]   # ZZ = "unknown region"
+
+
+async def _countries_in_other_markets(skip_market_id: Optional[str] = None) -> set:
+    q = ("query { markets(first: 50) { nodes { id conditions { regionsCondition { "
+         "regions(first: 250) { nodes { ... on MarketRegionCountry { code } } } } } } } }")
+    resp  = await _graphql(q)
+    codes = set()
+    for m in (((resp.get("data") or {}).get("markets") or {}).get("nodes")) or []:
+        if m["id"] == skip_market_id:
+            continue
+        rc = ((m.get("conditions") or {}).get("regionsCondition") or {})
+        for r in ((rc.get("regions") or {}).get("nodes")) or []:
+            if r.get("code"):
+                codes.add(r["code"])
+    return codes
+
+
+class CreateMarketInput(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
+    name:                 str                 = Field(..., min_length=1, description="Market name, e.g. 'International'")
+    handle:               Optional[str]       = Field(default=None, description="Optional handle")
+    countries:            Optional[List[str]] = Field(default=None, description="ISO country codes to include, e.g. ['DE','FR']")
+    all_countries_except: Optional[List[str]] = Field(
+        default=None,
+        description="Include every country EXCEPT these codes (e.g. war zones ['RU','UA','BY']). "
+                    "Use instead of 'countries'.",
+    )
+    skip_countries_in_other_markets: bool = Field(
+        default=True, description="With all_countries_except: leave out countries that already belong to another market",
+    )
+    local_currencies: bool          = Field(default=True, description="Let customers pay in their local currency")
+    base_currency:    Optional[str] = Field(default=None, description="Market base currency, e.g. 'EUR' (optional)")
+    rounding_enabled: Optional[bool] = Field(default=None, description="Round converted prices (e.g. 49.00)")
+    status:           str           = Field(default="ACTIVE", description="ACTIVE or DRAFT")
+
+
+@mcp.tool(
+    name="shopify_create_market",
+    annotations={"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
+)
+async def shopify_create_market(params: CreateMarketInput) -> str:
+    """Create a market for a set of countries, with local-currency settings.
+    Use all_countries_except to sell worldwide minus excluded countries."""
+    try:
+        if bool(params.countries) == bool(params.all_countries_except):
+            return "Give exactly one of 'countries' or 'all_countries_except'."
+        if params.countries:
+            codes = [c.upper() for c in params.countries]
+        else:
+            excluded = {c.upper() for c in params.all_countries_except}
+            if params.skip_countries_in_other_markets:
+                excluded |= await _countries_in_other_markets()
+            codes = [c for c in await _all_country_codes() if c not in excluded]
+        currency: Dict[str, Any] = {"localCurrencies": params.local_currencies}
+        if params.base_currency:
+            currency["baseCurrency"] = params.base_currency.upper()
+        if params.rounding_enabled is not None:
+            currency["roundingEnabled"] = params.rounding_enabled
+        inp: Dict[str, Any] = {
+            "name": params.name,
+            "status": params.status.upper(),
+            "conditions": {"regionsCondition": {"regions": [{"countryCode": c} for c in codes]}},
+            "currencySettings": currency,
+        }
+        if params.handle:
+            inp["handle"] = params.handle
+        q = (f"mutation($input: MarketCreateInput!) {{ marketCreate(input: $input) {{ "
+             f"market {{ {MARKET_FIELDS} }} userErrors {{ field message code }} }} }}")
+        resp = await _graphql(q, {"input": inp})
+        out  = json.loads(_gql_result(resp, "marketCreate"))
+        return _fmt({"countries_requested": len(codes), "response": out})
+    except Exception as e:
+        return _error(e)
+
+
+class UpdateMarketInput(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
+    market_id:        str                 = Field(..., description="Market GID, e.g. gid://shopify/Market/123")
+    name:             Optional[str]       = Field(default=None)
+    status:           Optional[str]       = Field(default=None, description="ACTIVE or DRAFT")
+    add_countries:    Optional[List[str]] = Field(default=None, description="Country codes to add")
+    remove_countries: Optional[List[str]] = Field(default=None, description="Country codes to remove")
+    local_currencies: Optional[bool]      = Field(default=None)
+    base_currency:    Optional[str]       = Field(default=None)
+    rounding_enabled: Optional[bool]      = Field(default=None)
+
+
+@mcp.tool(
+    name="shopify_update_market",
+    annotations={"readOnlyHint": False, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def shopify_update_market(params: UpdateMarketInput) -> str:
+    """Update a market: rename, activate/deactivate, add/remove countries, change currency settings."""
+    try:
+        inp: Dict[str, Any] = {}
+        if params.name:
+            inp["name"] = params.name
+        if params.status:
+            inp["status"] = params.status.upper()
+        cond: Dict[str, Any] = {}
+        if params.add_countries:
+            cond["conditionsToAdd"] = {"regionsCondition": {"regions": [{"countryCode": c.upper()} for c in params.add_countries]}}
+        if params.remove_countries:
+            cond["conditionsToDelete"] = {"regionsCondition": {"regions": [{"countryCode": c.upper()} for c in params.remove_countries]}}
+        if cond:
+            inp["conditions"] = cond
+        currency: Dict[str, Any] = {}
+        if params.local_currencies is not None:
+            currency["localCurrencies"] = params.local_currencies
+        if params.base_currency:
+            currency["baseCurrency"] = params.base_currency.upper()
+        if params.rounding_enabled is not None:
+            currency["roundingEnabled"] = params.rounding_enabled
+        if currency:
+            inp["currencySettings"] = currency
+        if not inp:
+            return "Nothing to update."
+        q = (f"mutation($id: ID!, $input: MarketUpdateInput!) {{ marketUpdate(id: $id, input: $input) {{ "
+             f"market {{ {MARKET_FIELDS} }} userErrors {{ field message code }} }} }}")
+        return _gql_result(await _graphql(q, {"id": params.market_id, "input": inp}), "marketUpdate")
+    except Exception as e:
+        return _error(e)
+
+
+@mcp.tool(
+    name="shopify_list_currencies",
+    annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def shopify_list_currencies(params: EmptyInput) -> str:
+    """List the shop's currency settings (which currencies are enabled for local pricing)."""
+    try:
+        q = ("query { shop { currencyCode enabledPresentmentCurrencies "
+             "currencySettings(first: 250) { nodes { currencyCode currencyName enabled rateUpdatedAt } } } }")
+        return _gql_result(await _graphql(q), "shop")
+    except Exception as e:
+        return _error(e)
+
+
+@mcp.tool(
+    name="shopify_list_languages",
+    annotations={"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def shopify_list_languages(params: EmptyInput) -> str:
+    """List the shop's languages (enabled/published) and all languages that can be added."""
+    try:
+        q = ("query { shopLocales { locale name primary published marketWebPresences { id } } "
+             "availableLocales { isoCode name } }")
+        return _gql_result(await _graphql(q))
+    except Exception as e:
+        return _error(e)
+
+
+class LanguageInput(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
+    locale:    str  = Field(..., description="Locale code, e.g. 'de', 'fr', 'nl', 'es', 'it'")
+    publish:   bool = Field(default=True, description="Publish the language on the storefront after enabling")
+    market_web_presence_ids: Optional[List[str]] = Field(
+        default=None, description="Optional: only publish on these market web presences (from shopify_list_markets)",
+    )
+
+
+@mcp.tool(
+    name="shopify_enable_language",
+    annotations={"readOnlyHint": False, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+)
+async def shopify_enable_language(params: LanguageInput) -> str:
+    """Add a language to the shop and (optionally) publish it. Translations themselves are managed
+    via Translate & Adapt or shopify_graphql (translationsRegister)."""
+    try:
+        q = ("mutation($locale: String!, $ids: [ID!]) { shopLocaleEnable(locale: $locale, marketWebPresenceIds: $ids) { "
+             "shopLocale { locale name published } userErrors { field message } } }")
+        resp = await _graphql(q, {"locale": params.locale, "ids": params.market_web_presence_ids})
+        if resp.get("errors") or ((resp.get("data") or {}).get("shopLocaleEnable") or {}).get("userErrors"):
+            return _gql_result(resp, "shopLocaleEnable")
+        if not params.publish:
+            return _gql_result(resp, "shopLocaleEnable")
+        upd: Dict[str, Any] = {"published": True}
+        if params.market_web_presence_ids:
+            upd["marketWebPresenceIds"] = params.market_web_presence_ids
+        q2 = ("mutation($locale: String!, $s: ShopLocaleInput!) { shopLocaleUpdate(locale: $locale, shopLocale: $s) { "
+              "shopLocale { locale name published } userErrors { field message } } }")
+        return _gql_result(await _graphql(q2, {"locale": params.locale, "s": upd}), "shopLocaleUpdate")
+    except Exception as e:
+        return _error(e)
+
+
+# ═══════════════════════════════════════════════════════════════════════════
 # DAILY PROFIT & ROAS (Shopify + CJ Dropshipping + Google Ads)
 # ═══════════════════════════════════════════════════════════════════════════
 
