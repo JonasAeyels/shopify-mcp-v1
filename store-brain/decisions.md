@@ -137,3 +137,6 @@
 - Eigenaar stuurde listing "100% merino wool" polo-kraag trui (7 kleuren) en vroeg of dat goede stof is voor hogere prijzen. → Ja, merino past bij high ticket, mits echt: staal bestellen, label + brandtest, kleuren beperken (geen zwart/fel), regular fit i.p.v. loose. Zie store-build.md Stofrichtlijn.
 - Eigenaar: de merino-polo kost €20 op AliExpress (excl. verzending). → Grensgeval: kan dunne echte merino zijn, maar ook een mix. Eerst 1–2 stalen testen; alleen "100% merino" vermelden als label + test dat bevestigen (textieletikettering EU/UK).
 - Eigenaar: "dit zijn wel goede producten denk ik om te gaan listen." → Merino gebreide polo (polo-kraag) = eerste kandidaat voor het nieuwe assortiment (categorie Knitwear/Polos). Voorwaarde blijft: staal testen voor live.
+
+## 2026-12-11 — Plan morgen: productresearch → Excel → listen
+- Eigenaar: geen concept nu. Morgen doet eigenaar productresearch en levert een **Excel-sheet** met producten die Claude mag listen. Claude maakt per product foto's met Gemini (na koppeling) en we laden ze samen op in Shopify.

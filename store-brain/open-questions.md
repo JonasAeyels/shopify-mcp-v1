@@ -18,6 +18,10 @@
 - [ ] Levertijden & retourbeleid
 - [ ] Gemini-koppeling voor beeldgeneratie (gepland 12/12)
 
+## Gepland 12/12
+- [ ] Eigenaar levert Excel met producten om te listen → Claude: namen, beschrijvingen, prijzen, Gemini-foto's, uploaden in Shopify (samen).
+- [ ] Gemini-koppeling voor beelden.
+
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
 _De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._
 - [ ] Stoffen/leveranciers: welke stoffen en welke leveranciers gebruikt hij voor high ticket zonder veel refunds?
