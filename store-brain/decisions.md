@@ -62,3 +62,6 @@
 ## 2026-12-11 — Nieuwe referentie: Luca Faloni
 - Eigenaar deelt **lucafaloni.com** als goede high-ticket store (aanbevolen door iemand die succesvol is in high ticket fashion). Geanalyseerd → competitors.md.
 - Kern: prijzen £110–525 (zelfde klasse als wij), nooit sales/geen BF, gratis express vanaf £300, gratis retour 60 dagen, "Style with" op elke productpagina, model + materiaal als productnaam, loyaltyprogramma. Enige korting: 10% bij nieuwsbriefinschrijving.
+
+## 2026-12-11 — Retourbeleid nog open
+- Eigenaar weet nog niet of er gratis retour komt en voor hoeveel dagen → op de lijst "Vragen voor de high-ticket mentor" gezet (open-questions.md).

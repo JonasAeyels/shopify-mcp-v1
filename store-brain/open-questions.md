@@ -16,3 +16,7 @@
 - [ ] Stijl (quiet luxury, streetwear, ...)
 - [~] Inspiratie-brands: Suitsupply, Aurélien (+ lijst competitors volgt)
 - [ ] Levertijden & retourbeleid
+
+## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
+_De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._
+- [ ] Retourbeleid: gratis retour aanbieden? Zo ja, binnen hoeveel dagen (Luca Faloni: gratis, 60 dagen wereldwijd; Maen Donati 30; Aurélien 14)?
