@@ -6,6 +6,11 @@
 
 ## Economics
 - Doel: zeer hoge AOV (high-ticket).
+- AOV-hefbomen: Shop the Look / complete looks.
+- Geen kortingen, enkel op speciale dagen (BF e.d.).
+
+## Packaging
+- Premium packaging via de supplier (in uitwerking door eigenaar) – doel: unboxing-ervaring, returning customers.
 
 ## Markten
 - Worldwide verkopen, behalve uitgesloten landen.

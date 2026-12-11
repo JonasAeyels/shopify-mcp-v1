@@ -15,7 +15,9 @@
 - Richting: quiet luxury / old money (af te leiden uit inspiratie; te bevestigen).
 
 ## Positionering / doelgroep
-- (nog in te vullen)
+- **Menswear only** (voorlopig).
+- Prijsbeleid: **volle prijs**, nooit korting behalve speciale dagen (Black Friday e.d.).
+- Doel: premium customer experience → returning customers.
 
 ## Naam & identiteit
 - Werknaam: **Foxistore = tijdelijk** (voor review door derde). Definitieve naam komt vóór launch, pas ná de review.

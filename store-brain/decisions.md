@@ -39,3 +39,7 @@
 - Competitors volgens eigenaar: **Aurélien** en **"maendonati"** (exacte naam/link te bevestigen), naast inspiratie Suitsupply.
 - Extra competitor: **Pirloni** (eigenaar).
 - Competitors geanalyseerd (Maen Donati, Pirloni) → `store-brain/competitors.md`. Netwerk-omgeving "shopify-mcp-v1" aangemaakt met toegang tot maendonati.us, pirloni.com, suitsupply.com.
+- **Doelgroep: enkel menswear** (voorlopig).
+- **Shop the Look** komt er, om de AOV te verhogen.
+- **Kortingsbeleid: nooit korting**, alleen op speciale dagen (Black Friday e.d.). Volle prijs = standaard.
+- **Packaging:** eigenaar bekijkt premium packaging met de supplier → sterke customer experience → returning customers.

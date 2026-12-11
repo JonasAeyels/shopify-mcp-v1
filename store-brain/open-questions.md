@@ -7,7 +7,8 @@
 - [x] Valuta: elke klant betaalt in eigen lokale valuta
 - [x] Uitsluitlijst landen (zie operations.md)
 - [ ] Welke talen (vertalingen)?
-- [ ] Doelgroep (geslacht, leeftijd, stijl)
+- [~] Doelgroep: menswear (leeftijd nog te bepalen)
+- [ ] Packaging-concept (eigenaar met supplier)
 - [ ] Productcategorieën en prijsrange
 - [ ] Definitieve merknaam (na review)
 - [ ] Stijl (quiet luxury, streetwear, ...)

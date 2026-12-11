@@ -27,6 +27,7 @@
 - Worldwide verkopen → Shopify Markets instellen: lokale valuta (nu alleen GBP), vertalingen, verzendzones, duties/taxes.
 
 ## Must-haves (uit eerste briefing)
+- **Shop the Look** (complete outfits kopen, AOV omhoog)
 - Color swatches in brand-stijl
 - Size charts in brand-stijl
 - Alles wat een store "brand-waardig" maakt
