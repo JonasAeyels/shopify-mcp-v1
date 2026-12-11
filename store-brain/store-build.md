@@ -47,6 +47,9 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
 
+### Kandidaten nieuw assortiment
+- **Merino gebreide polo** (polo-kraag, 7 kleuren bij leverancier, ±€20 inkoop excl. verzending, AliExpress). Kleuren te kiezen zonder zwart; regular fit; staal testen. Richtprijs €129–169.
+
 ### Stofrichtlijn (11/12) — kwaliteit, weinig refunds
 - Eigenaar: low-ticket = vooral polyester = lage kwaliteit. Nieuw assortiment: **natuurlijke stoffen als hoofdstof**.
 - Shirts: 100% katoen (poplin, oxford, twill; liefst lange vezel: Egyptisch/Supima), linnen of katoen-linnen voor zomer.
