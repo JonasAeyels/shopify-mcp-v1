@@ -24,6 +24,14 @@
 - Winkelwagen = drawer (schuift in), prijs zichtbaar in zoeksuggesties, valutacode zichtbaar.
 - Logo/naam nog niet ingesteld (tijdelijke naam) → later in theme-instellingen, op één plek.
 
+### Globale elementen (stap 2, 11/12 — toegepast op werkthema)
+- **Aankondigingsbalk** (donker schema 4, roteert elke 5 s): "Complimentary shipping on orders over €300" (link verzendbeleid) · "Worldwide delivery · Pay in your local currency" · "Timeless menswear, made to last". Geen retourbelofte zolang retourbeleid open is.
+- **Header:** logo/naam gecentreerd bovenaan, menu `brand-main-menu` eronder, land/valuta-kiezer aan, taalkiezer uit (alleen Engels), sticky bij omhoog scrollen.
+- **Hoofdmenu `brand-main-menu`:** Shirts · Polos · Knitwear · Trousers · Loafers · The Looks · About.
+- **Footer** (lichte steenkleur, schema 2): kolom Shop (`brand-footer-shop`), kolom Customer care (`brand-footer-care`: Contact, FAQ, Shipping, Returns, Track your order), kolom "The house" (korte merktekst zonder merknaam), nieuwsbrief "Be the first to discover new arrivals" (geen korting), land/valuta-kiezer, betaaliconen, policies.
+- Merknaam nergens hardcoded in teksten → naamswissel = alleen winkelnaam/logo aanpassen.
+- **Nieuwe collecties** (leeg, gepubliceerd op Online Store): shirts, polos, knitwear, trousers, loafers, the-looks. Oude collecties (tops, bottoms, shoes, men, women) en live menu's (main-menu, footer) ongewijzigd voor live Dawn.
+
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
 

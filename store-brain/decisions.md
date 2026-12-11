@@ -65,3 +65,7 @@
 
 ## 2026-12-11 — Retourbeleid nog open
 - Eigenaar weet nog niet of er gratis retour komt en voor hoeveel dagen → op de lijst "Vragen voor de high-ticket mentor" gezet (open-questions.md).
+
+## 2026-12-11 — Basisstijl goedgekeurd, stap 2 uitgevoerd
+- Eigenaar keurt basisstijl goed ("ja nu zie ik het, ga verder met stap 2").
+- Stap 2 op werkthema: aankondigingsbalk (3 roterende berichten), gecentreerde header met nieuw menu (Shirts, Polos, Knitwear, Trousers, Loafers, The Looks, About), nieuwe footer (Shop / Customer care / The house + nieuwsbrief zonder korting). 6 nieuwe lege collecties aangemaakt + 3 nieuwe menu's (brand-*). Live thema en live menu's niet aangeraakt. Details: store-build.md.
