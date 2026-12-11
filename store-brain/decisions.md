@@ -13,3 +13,4 @@
 - Railway omgezet naar Client ID + Secret van 'claude agent' (eigenaar). Eerste test: `Token refresh failed (400)` bij client_credentials-grant → reden staat in Railway-logs (te checken: app geïnstalleerd in UK Foxistore? juiste ID/secret zonder spaties? SHOPIFY_STORE = yhnfvn-df?).
 - App 'claude agent' geïnstalleerd + Railway-vars aangepast (eigenaar). Hertest: nog steeds `Token refresh failed (400)`. Exacte Shopify-reden uit Railway-logs nodig.
 - Redeploy gedaan (eigenaar). Nog steeds `Token refresh failed (400)` → deploy is niet het probleem; ligt aan credentials of app↔store-koppeling. Wachten op exacte logregel.
+- Railway-log: `POST https://yhnfvn-df.myshopify.com/admin/oauth/access_token → 400 Oauth error invalid_request`. Winkeladres klopt; Shopify herkent de combinatie Client ID/Secret niet voor deze winkel (verkeerde/onvolledige ID of secret, app-versie niet released of niet op deze store geïnstalleerd, of app in andere organisatie dan de store).
