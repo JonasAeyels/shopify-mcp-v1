@@ -7,8 +7,14 @@
   - Bedrijfsadres: Hong Kong. Store is live (geen wachtwoord). Belastingen inbegrepen in prijzen.
 
 ## Shopify-app voor de MCP
-- Naam: **claude agent** (Dev Dashboard-app, versie claude-agent-1 actief sinds 11/12). Beslissing eigenaar: **volledige toegang** (agent doet alles in Shopify). Versie 1 mist nog o.a. products/orders/customers → versie 2 met alle scopes.
+- Naam: **Claude agent all** (handle `claude-agent-all`, Dev Dashboard). **Volledige toegang** (beslissing eigenaar). Werkt sinds 11/12; Railway gebruikt SHOPIFY_CLIENT_ID/SECRET van deze app.
 - Credentials moeten in Railway staan (SHOPIFY_ACCESS_TOKEN of SHOPIFY_CLIENT_ID/SECRET).
+
+## Huidige stand Markets (11/12)
+- 1 market: Verenigd Koninkrijk (GB), actief.
+- Valuta: alleen GBP. Taal: alleen English.
+- Domeinen (alle en, aan geen market gekoppeld): foxistore.com, studioalua.com, moondistricts.myshopify.com, yhnfvn-df.myshopify.com.
+- 23 producten, 0 orders.
 
 ## Aandachtspunten
 - Worldwide verkopen → Shopify Markets instellen: lokale valuta (nu alleen GBP), vertalingen, verzendzones, duties/taxes.

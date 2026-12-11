@@ -8,5 +8,5 @@ Idee-rollen (te verfijnen naarmate de context groeit):
 
 ## Beschikbare tooling
 - MCP `Uk_store_foxistore_juist`: producten, orders, klanten, collecties, voorraad, fulfilment, winstrapporten.
-- Na deploy: `shopify_graphql` (vrije Admin GraphQL), markets, valuta's, talen.
+- Werkt: `shopify_graphql` (vrije Admin GraphQL), markets, valuta's, talen (app Claude agent all, volledige toegang).
 - App 'claude agent' krijgt volledige Admin API-toegang (beslissing eigenaar 11/12).
