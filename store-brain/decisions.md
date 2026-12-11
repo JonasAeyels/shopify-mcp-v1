@@ -86,3 +86,6 @@
 - Van de 11 actieve test-producten de eerste 2 foto's vrijgesteld (rembg) en op één warme steenkleur gezet (#EBE6DD, staand 1200×1500, zachte schaduw). Toegevoegd als nieuwe media (alt "Studio 1"/"Studio 2") en vooraan gezet. **Originele foto's blijven staan** (positie 3+) → terug te draaien door de Studio-foto's te verwijderen. Let op: dit is ook zichtbaar in de live winkel (zelfde producten).
 - Banner: stilleven van 4 paar loafers op een stenen sokkel, warme achtergrond (bestand hero_banner_studio.jpg in Files). Hero op werkthema: lichte achtergrond, donkere tekst (schema 1), geen overlay. Shop the Look-beeld = studio-foto kaki loafer.
 - Geen echte modelfoto mogelijk (geen beeldgenerator) → bij nieuw assortiment echte fotoshoot/modelbeelden voorzien.
+
+## 2026-12-11 — Footer donker voor meer kleurvariatie
+- Eigenaar: footer had dezelfde kleur als de voordelenbalk erboven → geen verschil tussen homepage en footer; "er moet meer kleurvariatie zijn". Footer → schema 4 (bijna-zwart #1C1A17, crème tekst). Regel: opeenvolgende secties nooit dezelfde achtergrondkleur; footer altijd duidelijk anders.
