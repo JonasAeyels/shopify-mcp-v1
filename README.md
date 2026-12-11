@@ -49,6 +49,9 @@ Example: if your admin URL is `https://acme-store.myshopify.com/admin`, your sto
    - `read_inventory`, `write_inventory`
    - `read_fulfillments`, `write_fulfillments`
    - `read_webhooks`, `write_webhooks`
+   - `read_markets`, `write_markets` (markets & local currencies)
+   - `read_locales`, `write_locales`, `read_translations`, `write_translations` (languages)
+   - Optional, for building the store via `shopify_graphql`: `read_themes`, `write_themes`, `read_content`, `write_content`, `read_online_store_navigation`, `write_online_store_navigation`, `read_files`, `write_files`, `read_shipping`, `write_shipping`, `read_discounts`, `write_discounts`
 7. Click **Save**
 8. Go to the **API credentials** tab → click **Install app** → confirm
 9. Click **Reveal token once** and copy the token immediately — it starts with `shpat_`
@@ -230,6 +233,13 @@ When adding the integration in Claude.ai, paste your `BEARER_TOKEN` value into t
 | `shopify_get_shop` | Get store info (name, currency, plan, etc.) |
 | `shopify_list_webhooks` | List configured webhooks |
 | `shopify_create_webhook` | Create a new webhook |
+| `shopify_graphql` | Run any Admin GraphQL query/mutation (translations, metafields, themes, pages, menus, ...) |
+| `shopify_list_markets` | List markets with countries, currency settings and domains/languages |
+| `shopify_create_market` | Create a market (e.g. worldwide except a list of countries) with local currencies |
+| `shopify_update_market` | Add/remove countries, rename, (de)activate, change currency settings |
+| `shopify_list_currencies` | List enabled presentment currencies |
+| `shopify_list_languages` | List shop languages and languages that can be added |
+| `shopify_enable_language` | Add and publish a language |
 | `daily_profit_report` | Daily profit & ROAS: Shopify revenue + CJ costs + Google Ads spend |
 | `profit_report_range` | Same report over a period (max 62 days), with totals, CJ product/shipping split and per-day rows |
 
@@ -278,6 +288,7 @@ Example prompts: *"Wat was mijn winst en ROAS gisteren?"* · *"Geef het winstrap
 | `SHOPIFY_CLIENT_ID` | No | — | OAuth client ID (advanced, replaces static token) |
 | `SHOPIFY_CLIENT_SECRET` | No | — | OAuth client secret (advanced) |
 | `SHOPIFY_API_VERSION` | No | `2024-10` | Shopify Admin API version |
+| `SHOPIFY_GRAPHQL_API_VERSION` | No | `2025-10` | Admin API version for the GraphQL tools (markets, languages, raw GraphQL) |
 | `PORT` | No | `8000` | Port the server listens on |
 | `MCP_TRANSPORT` | No | `streamable-http` | Transport protocol |
 | `BEARER_TOKEN` | No | — | Protects your MCP endpoint (set in both Railway and Claude) |
