@@ -15,7 +15,8 @@
 - Richting: quiet luxury / old money (af te leiden uit inspiratie; te bevestigen).
 
 ## Positionering / doelgroep
-- **Menswear only** (voorlopig).
+- **Menswear only** (voorlopig), echt **high-end** doelgroep.
+- Assortiment: shirts, polo's, broeken, knitwear, loafers. Prijzen €150–800.
 - Prijsbeleid: **volle prijs**, nooit korting behalve speciale dagen (Black Friday e.d.).
 - Doel: premium customer experience → returning customers.
 

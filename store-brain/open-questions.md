@@ -11,7 +11,7 @@
 - [ ] Welke talen (vertalingen)?
 - [~] Doelgroep: menswear (leeftijd nog te bepalen)
 - [x] Packaging start: branded zak + tissue (geen box)
-- [ ] Productcategorieën en prijsrange
+- [x] Categorieën: shirts, polo's, broeken, knitwear, loafers – €150–800
 - [ ] Definitieve merknaam (na review)
 - [ ] Stijl (quiet luxury, streetwear, ...)
 - [~] Inspiratie-brands: Suitsupply, Aurélien (+ lijst competitors volgt)
