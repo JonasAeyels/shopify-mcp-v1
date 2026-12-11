@@ -7,7 +7,7 @@
   - Bedrijfsadres: Hong Kong. Store is live (geen wachtwoord). Belastingen inbegrepen in prijzen.
 
 ## Shopify-app voor de MCP
-- Naam: **claude agent** (nieuwe app in UK Foxistore, alleen Admin API-scopes; incl. markets, locales, translations, themes, content, navigation, files, shipping, discounts + bestaande product/order/customer/inventory/fulfillment scopes).
+- Naam: **claude agent** (Dev Dashboard-app, versie claude-agent-1 actief sinds 11/12). Versie 1 mist nog products/orders/customers/inventory/fulfillments-scopes → versie 2 nodig met volledige lijst.
 - Credentials moeten in Railway staan (SHOPIFY_ACCESS_TOKEN of SHOPIFY_CLIENT_ID/SECRET).
 
 ## Aandachtspunten
