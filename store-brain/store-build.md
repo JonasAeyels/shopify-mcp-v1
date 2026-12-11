@@ -29,6 +29,17 @@
 ## Aandachtspunten
 - Worldwide verkopen → Shopify Markets instellen: lokale valuta (nu alleen GBP), vertalingen, verzendzones, duties/taxes.
 
+## Bouwplan (voorstel 11/12)
+0. Werkkopie van Dawn (niet gepubliceerd) – live pas na akkoord.
+1. Basisstijl: kleuren, lettertypes, knoppen, witruimte (quiet luxury / old money). Naam/logo centraal vervangbaar.
+2. Globaal: announcement bar, header + menu, footer, USP-blok.
+3. Homepage: hero, lines/collecties, Shop the Look, merkverhaal, USP's.
+4. Productpagina: kleurstalen met naam, maattabel-popup, fit-advies + fit-schaal, model-info, accordeons (fit / materiaal & stofgewicht / care / shipping), Complete the Look.
+5. Collecties + Shop the Look-pagina's.
+6. Pagina's: About/House, Shipping, Returns, FAQ, Size guide, Contact, policies.
+7. Producten invoeren zodra het nieuwe assortiment er is.
+8. Laatste check: checkout, betalingen, vertalingen, mobiel, snelheid → publiceren.
+
 ## Must-haves (uit eerste briefing)
 - **Shop the Look** (complete outfits kopen, AOV omhoog)
 - Color swatches in brand-stijl
