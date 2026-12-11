@@ -42,7 +42,7 @@ Volgorde (templates/index.json):
 6. Shop the Look (beeld + tekst): "The Weekend Look" → collectie the-looks.
 7. The House (merktekst): "Quiet luxury, made to last" → knop "Our story".
 8. Voordelenbalk (3 kolommen): Complimentary shipping (>€300) · Your local currency · Timeless quality. Geen retourbelofte.
-Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-producten (men/tops/bottoms/shoes, kleur "Sand & Stone") — terugzetten naar nieuwe collecties bij nieuw assortiment. Productfoto's in studio-look (steenkleur #EBE6DD, 4:5) en banner = stilleven loafers (hero_banner_studio.jpg). **Fotostijl-richtlijn voor nieuw assortiment:** zelfde achtergrondkleur, staand 4:5, zachte schaduw. Eigenaar: "1 op 1 kopiëren werkt bij dit businessmodel niet" → homepage wordt nog aangepast.
+Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-producten (men/tops/bottoms/shoes, kleur "Sand & Stone") — terugzetten naar nieuwe collecties bij nieuw assortiment. Productfoto's in studio-look (steenkleur #EBE6DD, 4:5) en banner = twee mannen in onze kleding (hero_men_studio.jpg, tekst links; eerder stilleven loafers hero_banner_studio.jpg). **Fotostijl-richtlijn voor nieuw assortiment:** zelfde achtergrondkleur, staand 4:5, zachte schaduw. Eigenaar: "1 op 1 kopiëren werkt bij dit businessmodel niet" → homepage wordt nog aangepast.
 
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.

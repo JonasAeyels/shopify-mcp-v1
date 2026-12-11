@@ -93,3 +93,6 @@
 ## 2026-12-11 — Geen zwart: footer en aankondigingsbalk in zandkleur
 - Eigenaar: "je gaat toch geen zwart gebruiken? Dat heb je bij geen enkele competitor gezien." Gecontroleerd: Aurélien-footer = warme zand #CCC2A7 met witte tekst; Luca Faloni = lichte accentkleur.
 - Kleurschema 4 aangepast van bijna-zwart naar zand #CCC2A7 (witte tekst) → footer, aankondigingsbalk en sale-badge niet meer zwart. Regel opgeslagen in brand.md.
+
+## 2026-12-11 — Banner met twee mannen
+- Eigenaar: "maak van de homepage banner een man of twee mannen die kleren aanhebben van ons". Geen beeldgenerator → samengesteld uit bestaande productfoto's: man in witte trui + zwarte corduroy broek (corduroy pants) en man in olijfgroene suède jas (zip-up jacket), vrijgesteld en samen op warme achtergrond met vloerschaduw (hero_men_studio.jpg in Files). Tekst nu links in het midden. Vorige banner (stilleven loafers) blijft in Files.
