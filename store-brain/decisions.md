@@ -69,3 +69,6 @@
 ## 2026-12-11 — Basisstijl goedgekeurd, stap 2 uitgevoerd
 - Eigenaar keurt basisstijl goed ("ja nu zie ik het, ga verder met stap 2").
 - Stap 2 op werkthema: aankondigingsbalk (3 roterende berichten), gecentreerde header met nieuw menu (Shirts, Polos, Knitwear, Trousers, Loafers, The Looks, About), nieuwe footer (Shop / Customer care / The house + nieuwsbrief zonder korting). 6 nieuwe lege collecties aangemaakt + 3 nieuwe menu's (brand-*). Live thema en live menu's niet aangeraakt. Details: store-build.md.
+
+## 2026-12-11 — Aurélien-homepage als voorbeeld
+- Eigenaar vindt de homepage van aurelien-online.com "meeeeega clean" en rustgevend, vooral de sectie "Colour of the Season – Sargasso Blue". Opbouw geanalyseerd → competitors.md. Dient als basis voor onze homepage (stap 3).

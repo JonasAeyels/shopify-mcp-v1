@@ -40,6 +40,22 @@
 - **Betaalmethodes:** Visa, Mastercard, Amex, Apple Pay, iDEAL, Twint (Adyen).
 - **Typografie:** Poppins (sans), veel zwart/wit, accentkleur rood #C9262B (spaarzaam).
 
+### Aurélien — homepage-opbouw (11/12, eigenaar: "meeeeega clean, rustgevend", vooral de kleur-sectie)
+Volgorde van de secties:
+1. Aankondigingsbalk: één zin "FREE SHIPPING ON ORDERS OVER €500".
+2. Header met logo.
+3. **Video hero** schermvullend: klein label "Now Live", titel "Fall/Winter 26", knop "Shop Now".
+4. **New Arrivals**-slider (label "FALL/WINTER"): productkaarten met materiaal/merk boven de naam, prijs.
+5. **Beeld + tekst:** "Gifts of Lasting Elegance / The Art of Gifting", korte tekst, knop "Gift Guide".
+6. **Collectielijst** als horizontale slider met grote staande beelden (84vw mobiel / 62vw desktop).
+7. **"Colour of the Season – Sargasso Blue"** (de favoriete sectie van de eigenaar): eigen achtergrondkleur, kader eromheen, gecentreerde kop (klein label + grote titel), 2–3 zinnen sfeertekst over de kleur, knop "Shop now", rij van ±4 staande productfoto's allemaal in die ene kleur (jas, sneaker, trui, crewneck). Eén kleur = één verhaal → heel rustig.
+8. **Beeld + tekst:** product-spotlight (cashmere cap, "A timeless expression of Joie de Vivre").
+9. **"Aurélien Icons"**: slider met vaste bestsellers (Yacht Loafers, Voyager Loafers, Belts, City Loafers…) met "View".
+10. **Beeld + tekst (omgekeerd):** "Aurélien Stores".
+11. **Journal / "World of Aurélien"**: blogkaarten over materialen (cashmere, linen, suede) en winkelopeningen.
+12. **Iconenbalk** boven de footer: Worldwide Express Shipping / Easy Return and Exchange (14 dagen) / Timeless designs, Made in Italy and Europe.
+Stijl: titels Montserrat 500 HOOFDLETTERS met ruime letterafstand (0.12em), tekst Nunito Sans; veel witruimte, weinig tekst per sectie, grote staande foto's (verhouding ±3:4), één boodschap per sectie.
+
 ## Suitsupply
 - Website blokkeert automatische toegang (403) → niet geanalyseerd.
 
