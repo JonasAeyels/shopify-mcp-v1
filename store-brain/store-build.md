@@ -12,7 +12,7 @@
 
 ## Thema's (11/12)
 - Dawn = live (MAIN). Niet gepubliceerd: "FOXISTORE" = Impulse 8.0.0 (premium, Archetype; licentie onbekend) (10/11), "Kopie van Dawn" = Dawn 16.2.0 (24/11).
-- Beslissing eigenaar: starten met een **gratis thema**.
+- Beslissing eigenaar: starten met een **gratis thema** → **Dawn**. Impulse is niet gekocht (geüpload door derde, geen licentie) → niet gebruiken.
 - Werkwijze: bouwen op een niet-gepubliceerde kopie, pas live na akkoord eigenaar.
 
 ## Huidige stand Markets (11/12)

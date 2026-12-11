@@ -33,3 +33,4 @@
 - Thema's in de store: **Dawn** (live/MAIN), "FOXISTORE" (niet gepubliceerd, laatst gewijzigd 10/11), "Kopie van Dawn" (niet gepubliceerd, 24/11).
 - **Eigenaar: start met een gratis thema** (nu geen geld voor premium thema).
 - Ontdekt: thema "FOXISTORE" = **Impulse 8.0.0** (Archetype Themes, premium/betalend), niet gepubliceerd. "Kopie van Dawn" = Dawn 16.2.0. Onbekend of Impulse ooit gekocht is (dan gratis te gebruiken) of enkel een proefversie is.
+- Impulse (thema "FOXISTORE") is **niet gekocht** — door iemand anders geüpload, geen licentie → niet gebruiken. **We bouwen op Dawn** (gratis), op een niet-gepubliceerde kopie.
