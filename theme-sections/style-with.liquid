@@ -1,0 +1,95 @@
+{%- comment -%}
+  Style with — complete-the-look products under the product info.
+  Source order: product metafield custom.style_with (list of products) → section fallback product list.
+{%- endcomment -%}
+{%- liquid
+  assign sid = section.id
+  assign items = product.metafields.custom.style_with.value
+  if items == blank or items.size == 0
+    assign items = section.settings.fallback_products
+  endif
+-%}
+{%- if items != blank and items.size > 0 -%}
+<style>
+  #sw-{{ sid }} { padding: {{ section.settings.padding_top }}px 0 {{ section.settings.padding_bottom }}px; }
+  #sw-{{ sid }} .sw-inner { max-width: 1400px; margin: 0 auto; padding: 0 5rem; }
+  #sw-{{ sid }} .sw-head { text-align: center; margin-bottom: 4rem; }
+  #sw-{{ sid }} .sw-caption { font-size: 1.1rem; letter-spacing: .28em; text-transform: uppercase; opacity: .7; margin: 0 0 1.2rem; }
+  #sw-{{ sid }} .sw-title { margin: 0; font-size: clamp(2.8rem, 2.6vw, 3.8rem); }
+  #sw-{{ sid }} .sw-grid { display: grid; grid-template-columns: repeat({{ items.size | at_most: 4 }}, minmax(0, 1fr)); gap: 2.4rem; max-width: {% if items.size < 4 %}100rem{% else %}none{% endif %}; margin: 0 auto; }
+  #sw-{{ sid }} .sw-card { display: flex; flex-direction: column; }
+  #sw-{{ sid }} .sw-img { display: block; aspect-ratio: 4 / 5; overflow: hidden; background: rgba(var(--color-foreground), .04); }
+  #sw-{{ sid }} .sw-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s ease; }
+  #sw-{{ sid }} .sw-card:hover .sw-img img { transform: scale(1.03); }
+  #sw-{{ sid }} .sw-info { padding: 1.4rem 0 0; text-align: center; }
+  #sw-{{ sid }} .sw-name { display: block; text-decoration: none; color: inherit; font-size: 1.4rem; letter-spacing: .04em; }
+  #sw-{{ sid }} .sw-sub { display: block; font-size: 1.2rem; opacity: .6; margin-top: .3rem; }
+  #sw-{{ sid }} .sw-price { display: block; font-size: 1.3rem; margin-top: .6rem; }
+  #sw-{{ sid }} .sw-actions { display: flex; gap: .8rem; justify-content: center; margin-top: 1.4rem; flex-wrap: wrap; }
+  #sw-{{ sid }} .sw-actions select { font: inherit; font-size: 1.2rem; padding: .9rem 1.2rem; border: 1px solid rgba(var(--color-foreground), .3); background: transparent; color: inherit; max-width: 14rem; }
+  #sw-{{ sid }} .sw-btn { font: inherit; font-size: 1.15rem; letter-spacing: .18em; text-transform: uppercase; padding: 1rem 2rem; cursor: pointer;
+    background: rgb(var(--color-button)); color: rgb(var(--color-button-text)); border: 1px solid rgb(var(--color-button)); }
+  #sw-{{ sid }} .sw-btn[disabled] { opacity: .5; cursor: default; }
+  @media (max-width: 749px) {
+    #sw-{{ sid }} .sw-inner { padding: 0 1.6rem; }
+    #sw-{{ sid }} .sw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.2rem; }
+    #sw-{{ sid }} .sw-actions select { max-width: 100%; width: 100%; }
+    #sw-{{ sid }} .sw-btn { width: 100%; }
+  }
+</style>
+<div id="sw-{{ sid }}" class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="sw-inner">
+    <div class="sw-head">
+      {%- if section.settings.caption != blank -%}<p class="sw-caption">{{ section.settings.caption }}</p>{%- endif -%}
+      <h2 class="sw-title">{{ section.settings.heading }}</h2>
+    </div>
+    <div class="sw-grid">
+      {%- for p in items limit: 4 -%}
+        <div class="sw-card">
+          <a class="sw-img" href="{{ p.url }}">
+            {%- if p.featured_media -%}{{ p.featured_media | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400, 600, 900', sizes: '(min-width: 990px) 25vw, 50vw', alt: p.title }}{%- else -%}{{ 'product-apparel-1' | placeholder_svg_tag }}{%- endif -%}
+          </a>
+          <div class="sw-info">
+            <a class="sw-name" href="{{ p.url }}">{{ p.title | truncate: 42 }}</a>
+            {%- if p.selected_or_first_available_variant.option1 and p.has_only_default_variant == false -%}
+              <span class="sw-sub">{{ p.variants.size }} options</span>
+            {%- endif -%}
+            <span class="sw-price">{{ p.price | money }}</span>
+            {%- form 'product', p, class: 'sw-actions' -%}
+              {%- if p.has_only_default_variant -%}
+                <input type="hidden" name="id" value="{{ p.selected_or_first_available_variant.id }}">
+              {%- else -%}
+                <select name="id" aria-label="Choose option for {{ p.title | escape }}">
+                  {%- for v in p.variants -%}
+                    <option value="{{ v.id }}"{% unless v.available %} disabled{% endunless %}{% if v.id == p.selected_or_first_available_variant.id %} selected{% endif %}>{{ v.title }}{% unless v.available %} — sold out{% endunless %}</option>
+                  {%- endfor -%}
+                </select>
+              {%- endif -%}
+              <button type="submit" class="sw-btn"{% unless p.available %} disabled{% endunless %}>{% if p.available %}Add to cart{% else %}Sold out{% endif %}</button>
+            {%- endform -%}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Style with",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "paragraph", "content": "Shows the products from the product metafield custom.style_with. If that is empty, the fallback products below are shown." },
+    { "type": "text", "id": "caption", "label": "Caption", "default": "Complete the look" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Style with" },
+    { "type": "product_list", "id": "fallback_products", "label": "Fallback products", "limit": 4 },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Colour scheme", "default": "scheme-2" },
+    { "type": "range", "id": "padding_top", "label": "Padding top", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 80 },
+    { "type": "range", "id": "padding_bottom", "label": "Padding bottom", "min": 0, "max": 160, "step": 8, "unit": "px", "default": 80 }
+  ],
+  "presets": [{ "name": "Style with" }],
+  "enabled_on": { "templates": ["product"] }
+}
+{% endschema %}

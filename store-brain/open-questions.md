@@ -16,6 +16,7 @@
 - [ ] Stijl (quiet luxury, streetwear, ...)
 - [~] Inspiratie-brands: Suitsupply, Aurélien (+ lijst competitors volgt)
 - [ ] Levertijden & retourbeleid
+- [ ] Gemini-koppeling voor beeldgeneratie (gepland 12/12)
 
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
 _De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._

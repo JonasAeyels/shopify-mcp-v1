@@ -1,0 +1,74 @@
+{%- comment -%}
+  View all colours at once — opens a dialog with one tile per colour value.
+  Usage (custom liquid block on product page): {% render 'view-all-colours', product: product %}
+{%- endcomment -%}
+{%- liquid
+  assign colour_index = -1
+  assign colour_option = blank
+  for option in product.options_with_values
+    assign oname = option.name | downcase
+    if oname == 'color' or oname == 'colour' or oname == 'kleur' or oname == 'couleur' or oname == 'farbe'
+      assign colour_index = forloop.index0
+      assign colour_option = option
+      break
+    endif
+  endfor
+-%}
+{%- if colour_option != blank and colour_option.values.size > 1 -%}
+  {%- assign dlg = 'vac-' | append: product.id -%}
+  <style>
+    .vac-trigger { background: none; border: 0; padding: 0; margin: .4rem 0 1.6rem; font: inherit; font-size: 1.25rem; letter-spacing: .06em; color: rgb(var(--color-foreground)); text-decoration: underline; text-underline-offset: .35rem; cursor: pointer; opacity: .85; }
+    .vac-trigger:hover { opacity: 1; }
+    dialog.vac { border: 0; padding: 0; width: min(110rem, 94vw); max-height: 90vh; background: rgb(var(--color-background)); color: rgb(var(--color-foreground)); }
+    dialog.vac::backdrop { background: rgba(28, 26, 23, .45); }
+    .vac__head { display: flex; justify-content: space-between; align-items: center; padding: 2.4rem 3.2rem; border-bottom: 1px solid rgba(var(--color-foreground), .08); position: sticky; top: 0; background: inherit; z-index: 1; }
+    .vac__title { margin: 0; font-size: 2.2rem; }
+    .vac__count { font-size: 1.2rem; letter-spacing: .2em; text-transform: uppercase; opacity: .6; margin-left: 1.2rem; font-family: var(--font-body-family); }
+    .vac__close { background: none; border: 0; font-size: 2.6rem; line-height: 1; cursor: pointer; color: inherit; padding: .4rem .8rem; }
+    .vac__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.4rem 1.6rem; padding: 3.2rem; overflow: auto; }
+    .vac__item { text-decoration: none; color: inherit; display: block; }
+    .vac__img { aspect-ratio: 4 / 5; overflow: hidden; background: rgba(var(--color-foreground), .04); }
+    .vac__img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+    .vac__item:hover .vac__img img { transform: scale(1.03); }
+    .vac__name { margin-top: 1rem; text-align: center; font-size: 1.3rem; letter-spacing: .06em; }
+    .vac__item.is-current .vac__name { text-decoration: underline; text-underline-offset: .35rem; }
+    .vac__item.is-soldout { opacity: .45; }
+    @media (max-width: 749px) { .vac__grid { grid-template-columns: repeat(2, 1fr); padding: 2rem; gap: 2rem 1.2rem; } .vac__head { padding: 1.8rem 2rem; } }
+  </style>
+  <button type="button" class="vac-trigger" onclick="document.getElementById('{{ dlg }}').showModal()">View all colours at once</button>
+  <dialog class="vac" id="{{ dlg }}" onclick="if(event.target===this)this.close()">
+    <div class="vac__head">
+      <h2 class="vac__title">{{ colour_option.name }}<span class="vac__count">{{ colour_option.values.size }} colours</span></h2>
+      <button type="button" class="vac__close" aria-label="Close" onclick="this.closest('dialog').close()">&times;</button>
+    </div>
+    <div class="vac__grid">
+      {%- assign current = product.selected_or_first_available_variant -%}
+      {%- for value in colour_option.values -%}
+        {%- liquid
+          assign pick = blank
+          assign any_available = false
+          for v in product.variants
+            if v.options[colour_index] == value
+              if pick == blank
+                assign pick = v
+              endif
+              if v.available
+                assign any_available = true
+                if pick.available == false
+                  assign pick = v
+                endif
+              endif
+            endif
+          endfor
+          assign img = pick.featured_image | default: product.featured_image
+        -%}
+        <a class="vac__item{% if current.options[colour_index] == value %} is-current{% endif %}{% unless any_available %} is-soldout{% endunless %}" href="{{ product.url }}?variant={{ pick.id }}">
+          <div class="vac__img">
+            {%- if img -%}{{ img | image_url: width: 600 | image_tag: loading: 'lazy', widths: '300, 450, 600', sizes: '(min-width: 750px) 25vw, 50vw', alt: value }}{%- endif -%}
+          </div>
+          <div class="vac__name">{{ value }}{% unless any_available %} — sold out{% endunless %}</div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </dialog>
+{%- endif -%}
