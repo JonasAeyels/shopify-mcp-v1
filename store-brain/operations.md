@@ -9,6 +9,11 @@
 - AOV-hefbomen: Shop the Look / complete looks.
 - Geen kortingen, enkel op speciale dagen (BF e.d.).
 
+## Verzendkosten (klant)
+- Gratis vanaf €300.
+- Onder €300: €15 Europa, €25 rest van de wereld (vast per order).
+- Basis: drempel zoals Maen Donati (€300), structuur zoals Aurélien (vast tarief per regio); tarieven afgerond tussen Aurélien (€12,95 EU / €24,95 wereld). Nog te toetsen aan werkelijke verzendkost supplier.
+
 ## Packaging
 - Doel: unboxing-ervaring, returning customers.
 - **Start:** geen box (zwaar/duur). Branded verzendzak met logo/naam + tissue-papier rond de kleding. Box eventueel later.

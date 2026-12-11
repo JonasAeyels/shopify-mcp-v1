@@ -50,3 +50,4 @@
 - **Nieuw assortiment:** er komt een volledig nieuwe productmix van hogere kwaliteit en met hogere prijzen. De huidige producten waren een test om live te gaan via Google; **Google Merchant Center werd niet goedgekeurd** → **switch naar Meta** als verkoopkanaal.
 - **Assortiment:** shirts, polo's, broeken, knitwear, loafers. **Prijsklasse €150–800.** Doelgroep: echt high-end klanten.
 - Shipping competitors onderzocht (zie competitors.md): Aurélien gratis vanaf €500 + vast tarief per regio (€5,95–24,95); Maen Donati gratis vanaf $350/€300/£250; Pirloni gratis vanaf €50 (NL/BE altijd). Suitsupply blokkeert scraping.
+- **Shippingbeleid (eigenaar):** gratis verzending vanaf **€300**; daaronder vast **€15 Europa** en **€25 rest van de wereld** per order. (Nog in te stellen in Shopify; base currency is GBP → omrekening nodig.)
