@@ -49,3 +49,4 @@
 - Opgemerkt: huidige producten kosten £35–55 (bv. dames £34,95–54,95) — veel lager dan high-ticket positionering (Maen Donati $150–590).
 - **Nieuw assortiment:** er komt een volledig nieuwe productmix van hogere kwaliteit en met hogere prijzen. De huidige producten waren een test om live te gaan via Google; **Google Merchant Center werd niet goedgekeurd** → **switch naar Meta** als verkoopkanaal.
 - **Assortiment:** shirts, polo's, broeken, knitwear, loafers. **Prijsklasse €150–800.** Doelgroep: echt high-end klanten.
+- Shipping competitors onderzocht (zie competitors.md): Aurélien gratis vanaf €500 + vast tarief per regio (€5,95–24,95); Maen Donati gratis vanaf $350/€300/£250; Pirloni gratis vanaf €50 (NL/BE altijd). Suitsupply blokkeert scraping.

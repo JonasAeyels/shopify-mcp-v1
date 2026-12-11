@@ -19,8 +19,22 @@
 - **Productpagina:** "2 colours in 1" label, Klarna (3× zonder kosten), kleur-swatches, size guide-link + "runs small, order one size up", fit-schaal (Runs small / True to size / Runs large), Trustpilot-score bij knop, USP's onder knop (gratis verzending, 14 dagen retour, secure checkout, try-on in winkel), accordeons Details & fabric / Delivery & returns, "Model is 185cm wearing M", interactieve "one jacket, two looks", "Pair it with".
 - **Shipping:** gratis wereldwijd, verzending dezelfde dag vóór 15:00, 14 dagen retour.
 
-## Suitsupply / Aurélien
-- Nog niet geanalyseerd (Aurélien-domein nog toe te voegen aan netwerk).
+## Aurélien — aurelien-online.com
+- Old money / "Smart Luxury", Made in Italy & Europe. Shopify-thema **Prestige** (betalend). 250 producten, prijzen €67–1.965 (mediaan ±€289).
+- **Shipping:** gratis vanaf **€500**. Daaronder vast bedrag per order per bestemming: NL €5,95 · BE/DE ±€5,95 · rest Europa €12,95 · UK €12,50 · VS €23,50 · rest van de wereld €24,95.
+- Levertijden: NL/BE/DE 24–48u, Europa 48–72u, UK/VS/wereld 3–7 dagen. Verzonden vanuit NL, verzekerd, track & trace.
+- UK: Delivery Duties Paid (geen extra kosten voor klant). Buiten EU: btw terugbetaald.
+- Retour: 14 dagen; bij retour onder de €500-drempel wordt de verzendkost van de terugbetaling afgetrokken.
+
+## Suitsupply
+- Website blokkeert automatische toegang (403) → niet geanalyseerd.
+
+## Shipping-vergelijking
+| Merk | Prijsniveau | Gratis vanaf | Onder drempel |
+|---|---|---|---|
+| Aurélien | mediaan ±€289 | €500 | vast per regio: €5,95 – €24,95 |
+| Maen Donati | mediaan ±$225 | $350 / €300 / £250 | berekend in checkout per land |
+| Pirloni | mediaan ±€90 | NL/BE altijd; EU €50; UK/US/CA/AU $50 | €12,95 / $14,99 |
 
 ## Wat wij overnemen (voorstel)
 1. Collecties als benoemde "lines" + "Curated Looks" (shop de complete look) → hogere AOV.
