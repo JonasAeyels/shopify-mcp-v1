@@ -80,3 +80,9 @@
 ## 2026-12-11 — Homepage tijdelijk gevuld met test-producten
 - Eigenaar: "doe het visueel eens te zien met producten die op onze shop staan". Alleen werkthema aangepast: hero-beeld Beige.jpg, New Arrivals = collectie men, categorieën = tops/bottoms/shoes, Colour of the Season = "Sand & Stone" met 4 producten uit bottoms (featured-collection i.p.v. lege vakken), Shop the Look-beeld doublekhaki.jpg.
 - TIJDELIJK: terugzetten naar nieuwe collecties (shirts, polos, knitwear, trousers, loafers, the-looks) zodra het nieuwe assortiment er is. Productdata niet gewijzigd.
+
+## 2026-12-11 — Studio-look voor productfoto's + nieuwe banner
+- Eigenaar: "laat het echter lijken: alle producten dezelfde achtergrond, en een mooie bannerfoto".
+- Van de 11 actieve test-producten de eerste 2 foto's vrijgesteld (rembg) en op één warme steenkleur gezet (#EBE6DD, staand 1200×1500, zachte schaduw). Toegevoegd als nieuwe media (alt "Studio 1"/"Studio 2") en vooraan gezet. **Originele foto's blijven staan** (positie 3+) → terug te draaien door de Studio-foto's te verwijderen. Let op: dit is ook zichtbaar in de live winkel (zelfde producten).
+- Banner: stilleven van 4 paar loafers op een stenen sokkel, warme achtergrond (bestand hero_banner_studio.jpg in Files). Hero op werkthema: lichte achtergrond, donkere tekst (schema 1), geen overlay. Shop the Look-beeld = studio-foto kaki loafer.
+- Geen echte modelfoto mogelijk (geen beeldgenerator) → bij nieuw assortiment echte fotoshoot/modelbeelden voorzien.
