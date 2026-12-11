@@ -122,3 +122,6 @@
 
 ## 2026-12-11 — Kleurkeuze met variantfoto's
 - Eigenaar: "ik zou wel nog de variant images erbij willen laten zien, niet gewoon zo een vierkantje met de kleur." → Kleurkeuze op de productpagina toont nu per kleur een fotootje van die variant (4:5), gekozen kleur met zandrand. Geldt voor alle producten met variantfoto's.
+
+## 2026-12-11 — Productfoto's zoals Luca Faloni + beschrijving in uitklapper
+- Eigenaar (screenshot Luca Faloni): productfoto's moeten zo — kleine foto's links, grote foto met pijltjes; foto's kleiner zodat er meer ruimte is voor de tekst; beschrijving in een uitklapper boven Shipping enz. → Doorgevoerd in BRAND BUILD (pdp-gallery snippet, media medium, Description-uitklapper, icoontjes weg).

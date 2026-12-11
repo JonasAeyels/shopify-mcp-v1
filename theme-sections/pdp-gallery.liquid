@@ -1,0 +1,58 @@
+{%- comment -%}
+  PDP gallery (Luca Faloni-stijl): desktop = kleine foto's verticaal links, één grote foto met pijltjes.
+  Werkt met main-product gallery_layout "thumbnail". Gerenderd via een custom_liquid-blok.
+{%- endcomment -%}
+<style>
+  .product__media-list .product-media-container { --ratio: .8 !important; --preview-ratio: .8 !important; }
+  @media screen and (min-width: 990px) {
+    .product--thumbnail media-gallery { display: grid; grid-template-columns: 8.8rem minmax(0, 1fr); column-gap: 1.6rem; align-items: start; }
+    .product--thumbnail media-gallery > [id^="GalleryViewer"] { grid-column: 2; grid-row: 1; position: relative; }
+    .product--thumbnail media-gallery > [id^="GalleryThumbnails"] { grid-column: 1; grid-row: 1; display: block; margin: 0; }
+    .product--thumbnail .thumbnail-list { display: flex !important; flex-direction: column; gap: 1.2rem; max-height: calc(100vh - 14rem); overflow-y: auto; scrollbar-width: none; padding: 0 !important; margin: 0 !important; }
+    .product--thumbnail .thumbnail-list::-webkit-scrollbar { display: none; }
+    .product--thumbnail .thumbnail-list__item { width: 100% !important; max-width: none !important; flex: 0 0 auto; margin: 0 !important; }
+    .product--thumbnail .thumbnail-list__item::before { padding-bottom: 125% !important; }
+    .product--thumbnail .thumbnail[aria-current] { box-shadow: 0 0 0 .1rem rgb(var(--color-button)); border-color: rgb(var(--color-button)); }
+    .product--thumbnail [id^="GalleryThumbnails"] .slider-button { display: none !important; }
+    .pdpg-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 3; background: none; border: 0; padding: 1.4rem; cursor: pointer; color: rgb(var(--color-foreground)); opacity: .65; transition: opacity .2s; }
+    .pdpg-arrow:hover { opacity: 1; }
+    .pdpg-arrow svg { width: 1.6rem; height: 3.2rem; display: block; }
+    .pdpg-prev { left: 1.6rem; }
+    .pdpg-next { right: 1.6rem; }
+  }
+  @media screen and (max-width: 989px) { .pdpg-arrow { display: none; } }
+</style>
+<script>
+  (function () {
+    var svg = {
+      prev: '<svg viewBox="0 0 16 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M14 2 2 16l12 14"/></svg>',
+      next: '<svg viewBox="0 0 16 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 2l12 14L2 30"/></svg>'
+    };
+    function go(g, dir) {
+      var t = Array.prototype.filter.call(g.querySelectorAll('.thumbnail-list__item button.thumbnail'), function (b) { return b.offsetParent; });
+      if (!t.length) return;
+      var i = t.findIndex(function (b) { return b.hasAttribute('aria-current'); });
+      var n = (i + dir + t.length) % t.length;
+      t[n].click();
+      t[n].scrollIntoView({ block: 'nearest' });
+    }
+    function init() {
+      document.querySelectorAll('media-gallery[data-desktop-layout="thumbnail"]').forEach(function (g) {
+        var v = g.querySelector('[id^="GalleryViewer"]');
+        if (!v || v.querySelector('.pdpg-arrow')) return;
+        ['prev', 'next'].forEach(function (d) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'pdpg-arrow pdpg-' + d;
+          b.setAttribute('aria-label', d === 'prev' ? 'Previous image' : 'Next image');
+          b.innerHTML = svg[d];
+          b.addEventListener('click', function () { go(g, d === 'prev' ? -1 : 1); });
+          v.appendChild(b);
+        });
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    var timer;
+    new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(init, 150); }).observe(document.documentElement, { childList: true, subtree: true });
+  })();
+</script>
