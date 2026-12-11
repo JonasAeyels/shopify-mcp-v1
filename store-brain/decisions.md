@@ -129,3 +129,9 @@
 ## 2026-12-11 — Stofkeuze: weg van polyester
 - Eigenaar: "low ticket wordt meest polyester verzonden = low quality. Naar welke stof moeten we kijken om kwaliteit te sturen zonder te veel refunds?" → Richtlijn natuurlijke stoffen per categorie vastgelegd in store-build.md (Producten → Stofrichtlijn). Vraag over stoffen/leveranciers toegevoegd aan mentorlijst.
 - Eigenaar zei "oke" op: links alleen foto's van de gekozen kleur tonen (zoals Luca Faloni). → To-do productpagina.
+
+## 2026-12-11 — Footer compacter
+- Eigenaar: "onze footer is veel te groot voor al hetgeen er staat, mag ingekrompen worden." → Nieuwsbrief als 4e kolom naast Shop/Customer care/The house, minder witruimte (padding 36/20, kleinere tussenruimtes via custom CSS in footer-group.json). Hoogte desktop 717 → 477 px.
+
+## 2026-12-11 — Merino-trui als kandidaat
+- Eigenaar stuurde listing "100% merino wool" polo-kraag trui (7 kleuren) en vroeg of dat goede stof is voor hogere prijzen. → Ja, merino past bij high ticket, mits echt: staal bestellen, label + brandtest, kleuren beperken (geen zwart/fel), regular fit i.p.v. loose. Zie store-build.md Stofrichtlijn.

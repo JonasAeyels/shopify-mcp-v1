@@ -55,6 +55,7 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 - Broeken: wol (tropical wool), katoen twill/chino met 2–3% elastaan, linnen(-mix).
 - Schoenen: echt leer/suède, geen PU.
 - Kleine % elastaan/polyamide in een mix is oké (comfort, pasvorm); polyester als hoofdstof niet.
+- Check "100% wol/merino"-claims (vaak niet waar bij lage inkoopprijs): label, brandtest (wol = geur verbrand haar + as verkruimelt; acryl/polyester = smelt tot hard bolletje), voelen en wassen.
 - Altijd: staal bestellen, label checken (samenstelling + stofgewicht/GSM), wastest (krimp/pilling), eerlijke foto's + maattabel + stof en onderhoud op de productpagina.
 
 ## Huidige stand Markets (11/12)
