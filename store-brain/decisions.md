@@ -96,3 +96,8 @@
 
 ## 2026-12-11 — Banner met twee mannen
 - Eigenaar: "maak van de homepage banner een man of twee mannen die kleren aanhebben van ons". Geen beeldgenerator → samengesteld uit bestaande productfoto's: man in witte trui + zwarte corduroy broek (corduroy pants) en man in olijfgroene suède jas (zip-up jacket), vrijgesteld en samen op warme achtergrond met vloerschaduw (hero_men_studio.jpg in Files). Tekst nu links in het midden. Vorige banner (stilleven loafers) blijft in Files.
+
+## 2026-12-11 — Feedback: "dit is helemaal niet high ticket"
+- Eigenaar over banner met twee uitgeknipte mannen + huidige homepage: "dit is helemaal niet high ticket. We moeten echt gaan focussen op secties bouwen zoals onze concurrenten."
+- Conclusie: standaard Dawn-secties + samengestelde beelden ogen goedkoop. Aanpak voortaan: **eigen (custom) secties bouwen die de opbouw van Aurélien / Luca Faloni / Maen Donati volgen** (indeling, typografie, witruimte), i.p.v. standaard Dawn-blokken. Geen samengestelde "nep"-modelfoto's meer.
+- Start: custom sectie "Colour of the Season" (Aurélien-opbouw).
