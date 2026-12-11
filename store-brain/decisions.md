@@ -45,3 +45,5 @@
 - **Packaging:** eigenaar bekijkt premium packaging met de supplier → sterke customer experience → returning customers.
 - Huidige 23 producten (vendor Foxistore): 11 heren actief (bomber, loafers, corduroy/straight trousers, chelsea boots, zip-up jacket), 3 heren draft (casual/printed/waffle jackets), 9 dames actief (jackets, ankle boots, trousers, top). Dames past niet bij menswear-focus → beslissing eigenaar nodig.
 - **Packaging (start): geen box** (te zwaar/duur om te verzenden). Wel: mooie verzendzak met logo/naam + tissue-papier dat de kleding bedekt. Box mogelijk later.
+- **9 damesproducten gearchiveerd** (eigenaar akkoord): belted short jacket, black ankle boots, color block bomber, corduroy trousers, knit ankle boots, linen top, platform ankle boots, straight-leg pants, vintage moto jacket. Terug te zetten via status "active". Store heeft nu 11 actieve herenproducten + 3 drafts.
+- Opgemerkt: huidige producten kosten £35–55 (bv. dames £34,95–54,95) — veel lager dan high-ticket positionering (Maen Donati $150–590).

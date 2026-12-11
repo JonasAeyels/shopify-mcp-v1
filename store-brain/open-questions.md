@@ -2,7 +2,8 @@
 - [x] Store: UK Foxistore
 - [x] Theme: gratis thema (Dawn of ander gratis Shopify-thema)
 - [x] Impulse niet gekocht → Dawn
-- [ ] Wat met de 23 bestaande producten (11 heren actief, 3 heren draft, 9 dames actief)? Houden/archiveren?
+- [x] Dames gearchiveerd (9). Over: 11 heren actief + 3 draft.
+- [ ] Blijven de huidige herenproducten (prijzen ±£35–55) of komt er een nieuw high-ticket assortiment?
 - [x] Markten: worldwide behalve oorlogslanden
 - [x] Valuta: elke klant betaalt in eigen lokale valuta
 - [x] Uitsluitlijst landen (zie operations.md)
