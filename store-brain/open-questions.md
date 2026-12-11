@@ -3,7 +3,8 @@
 - [ ] Welk theme? Wat staat er nu in de store (producten, andere niche)?
 - [x] Markten: worldwide behalve oorlogslanden
 - [x] Valuta: elke klant betaalt in eigen lokale valuta
-- [ ] Exacte uitsluitlijst landen + welke talen
+- [x] Uitsluitlijst landen (zie operations.md)
+- [ ] Welke talen (vertalingen)?
 - [ ] Doelgroep (geslacht, leeftijd, stijl)
 - [ ] Productcategorieën en prijsrange
 - [ ] Merknaam & stijl (quiet luxury, streetwear, ...)
