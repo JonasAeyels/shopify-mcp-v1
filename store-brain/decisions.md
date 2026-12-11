@@ -1,0 +1,5 @@
+# Decision log
+
+## 2026-12-11
+- Start project: high-ticket fashion store voor Foxistore. Verkoop via Meta, kleding van Chinese leverancier (hoge kwaliteit), doel hoge AOV, later opschalen naar brand.
+- Werkwijze: Claude helpt met alles (code + strategie), stelt vragen één voor één, slaat alles op in `store-brain/`. Later wordt hieruit een agent-team gebouwd.
