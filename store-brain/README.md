@@ -10,3 +10,4 @@ zodat (toekomstige) agents altijd dezelfde context hebben.
 - `decisions.md` – chronologisch log van beslissingen (datum + wat + waarom)
 - `open-questions.md` – vragen die nog beantwoord moeten worden
 - `agents.md` – plan voor het toekomstige agent-team
+- `competitors.md` – analyse competitors en inspiratie (wat we overnemen)

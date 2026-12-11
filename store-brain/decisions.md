@@ -38,3 +38,4 @@
 - **Inspiratie-brands: Suitsupply en Aurélien** (eigenaar). Eigenaar heeft nog meer competitors om naar te kijken. Stijlrichting die daaruit volgt: quiet luxury / old money, verzorgd en tijdloos (interpretatie Claude, te bevestigen samen met de lijst).
 - Competitors volgens eigenaar: **Aurélien** en **"maendonati"** (exacte naam/link te bevestigen), naast inspiratie Suitsupply.
 - Extra competitor: **Pirloni** (eigenaar).
+- Competitors geanalyseerd (Maen Donati, Pirloni) → `store-brain/competitors.md`. Netwerk-omgeving "shopify-mcp-v1" aangemaakt met toegang tot maendonati.us, pirloni.com, suitsupply.com.
