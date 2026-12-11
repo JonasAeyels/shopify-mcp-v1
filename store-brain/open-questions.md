@@ -20,6 +20,7 @@
 
 ## Gepland 12/12
 - [ ] Eigenaar levert Excel met producten om te listen → Claude: namen, beschrijvingen, prijzen, Gemini-foto's, uploaden in Shopify (samen).
+  - Excel mag minimaal zijn (link + kleuren + maten); Claude leest stof enz. zelf van de AliExpress-pagina. aliexpress.com staat nog niet in de toegelaten hosts van de omgeving → morgen toevoegen; als AliExpress automatische bezoekers blokkeert: screenshots als plan B.
 - [ ] Gemini-koppeling voor beelden.
 
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
