@@ -76,3 +76,7 @@
 ## 2026-12-11 — Stap 3: homepage eerste versie
 - Eigenaar akkoord met homepage-opbouw naar Aurélien-voorbeeld, maar: "daarna gaan we ze nog aanpassen want 1 op 1 kopiëren werkt bij dit businessmodel niet".
 - Gebouwd op werkthema: hero, New Arrivals, Shop by category, Colour of the Season (+4 kleurproducten), Shop the Look, The House, voordelenbalk. Placeholders voor beelden/teksten. Details: store-build.md.
+
+## 2026-12-11 — Homepage tijdelijk gevuld met test-producten
+- Eigenaar: "doe het visueel eens te zien met producten die op onze shop staan". Alleen werkthema aangepast: hero-beeld Beige.jpg, New Arrivals = collectie men, categorieën = tops/bottoms/shoes, Colour of the Season = "Sand & Stone" met 4 producten uit bottoms (featured-collection i.p.v. lege vakken), Shop the Look-beeld doublekhaki.jpg.
+- TIJDELIJK: terugzetten naar nieuwe collecties (shirts, polos, knitwear, trousers, loafers, the-looks) zodra het nieuwe assortiment er is. Productdata niet gewijzigd.
