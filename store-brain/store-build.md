@@ -6,6 +6,10 @@
   - Plan: Grow. Valuta: GBP (enige actieve presentment currency). Taal: en. Tijdzone: Europe/London.
   - Bedrijfsadres: Hong Kong. Store is live (geen wachtwoord). Belastingen inbegrepen in prijzen.
 
+## Shopify-app voor de MCP
+- Naam: **claude agent** (nieuwe app in UK Foxistore, alleen Admin API-scopes; incl. markets, locales, translations, themes, content, navigation, files, shipping, discounts + bestaande product/order/customer/inventory/fulfillment scopes).
+- Credentials moeten in Railway staan (SHOPIFY_ACCESS_TOKEN of SHOPIFY_CLIENT_ID/SECRET).
+
 ## Aandachtspunten
 - Worldwide verkopen → Shopify Markets instellen: lokale valuta (nu alleen GBP), vertalingen, verzendzones, duties/taxes.
 
