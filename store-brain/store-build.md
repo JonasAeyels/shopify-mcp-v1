@@ -84,6 +84,7 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 ### Stap 4 — Productpagina (11/12, klaar in werkversie)
 - Opbouw (Luca Faloni): grote foto's onder elkaar links, info rechts blijft staan bij scrollen. Rechts: titel · prijs · kleur + maat (knoppen) · **View all colours at once** · Add to cart (zand) · vertrouwensregel (gratis verzending >€300 · veilig betalen · lokale munt) · beschrijving · uitklapper "Size & fit" · uitklapper "Shipping & delivery".
 - Daaronder: **Style with** (schema 2) → **You may like** (aanbevolen producten, 4 naast elkaar).
+- **Kleurkeuze = fotootjes per kleur** (niet meer gekleurde vierkantjes). Aangepast in `snippets/product-variant-options.liquid` (kopie in `theme-sections/`): elke kleur toont de foto van die variant, gekozen kleur krijgt een zandkleurig randje. Heeft een variant geen foto, dan valt hij terug op het gewone vierkantje.
 - Bewust weggelaten tot beslist: retourbelofte en cadeauverpakking.
 - Style with ingevuld voor 5 test-producten; andere producten tonen niets tot het metaveld ingevuld is.
 - Homepage-volgorde nu: hero (stilleven loafers, teruggezet) · New Arrivals · Shop by category · **Colour story** · Shop the Look · The House · voordelen.

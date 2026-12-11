@@ -119,3 +119,6 @@
 
 ## 2026-12-11 — Stap 4 productpagina gebouwd (werkversie)
 - Productpagina in BRAND BUILD naar Luca Faloni-opbouw: grote foto's links, info rechts (sticky), View all colours at once, Style with (metaveld custom.style_with), You may like. Geen retour-/cadeauclaims tot die beslist zijn. Details → store-build.md.
+
+## 2026-12-11 — Kleurkeuze met variantfoto's
+- Eigenaar: "ik zou wel nog de variant images erbij willen laten zien, niet gewoon zo een vierkantje met de kleur." → Kleurkeuze op de productpagina toont nu per kleur een fotootje van die variant (4:5), gekozen kleur met zandrand. Geldt voor alle producten met variantfoto's.
