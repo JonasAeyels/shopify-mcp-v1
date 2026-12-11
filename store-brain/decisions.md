@@ -106,3 +106,6 @@
 - Gebouwd als eigen sectie (niet Dawn-standaard), exact naar Aurélien-indeling (70/30, 4 producten + grote foto, gecentreerde tekst). Vervangt de oude rich-text + productrij.
 - Knoppen globaal van bijna-zwart naar zand #CCC2A7 met witte tekst (Aurélien-stijl, eigenaar wil geen zwart).
 - Banner met twee uitgeknipte mannen verwijderd → terug naar stilleven loafers (tijdelijk tot echte fotoshoot).
+
+## 2026-12-11 — Luca Faloni-productpagina als voorbeeld
+- Eigenaar: productpagina van Luca Faloni (white cashmere-cotton shirt) is "echt niet normaal goed". Opbouw geanalyseerd → competitors.md. Basis voor onze productpagina (stap 4).

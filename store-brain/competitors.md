@@ -56,6 +56,23 @@ Volgorde van de secties:
 12. **Iconenbalk** boven de footer: Worldwide Express Shipping / Easy Return and Exchange (14 dagen) / Timeless designs, Made in Italy and Europe.
 Stijl: titels Montserrat 500 HOOFDLETTERS met ruime letterafstand (0.12em), tekst Nunito Sans; veel witruimte, weinig tekst per sectie, grote staande foto's (verhouding ±3:4), één boodschap per sectie.
 
+### Luca Faloni — productpagina-opbouw (11/12, eigenaar: "echt niet normaal goed")
+Voorbeeld: /shop/white-cashmere-cotton-shirt (Classic Shirt – Cashmere-Cotton, £245). Van boven naar onder:
+1. **Galerij:** grote modelfoto's (vooraanzicht, detail), alt-teksten beschrijvend.
+2. **Titel in 2 regels:** model ("Classic Shirt") + materiaal ("Cashmere-Cotton") — geen lange SEO-titel.
+3. **Prijs** + "VAT included".
+4. **Kleur:** naam van gekozen kleur + rij kleurstalen (11 kleuren: White, Lilac, Light Pink, Light Blue, Steel Blue, Navy, Forest Green, Sand, Rust, Charcoal, Black) + link **"View all colours at once"** (alle kleuren in één overzicht).
+5. **Fit-keuze** (Regular / Slim) met **SIZE GUIDE**-link (maattabel in cm/inch + "Model is 185cm and is wearing size Large in Slim Fit").
+6. **Maatkeuze** als knoppen (XS/15 … 4XL/18, met boordmaat).
+7. Regel "Add complimentary gift wrap and handwritten note in cart or checkout".
+8. **Add to cart** (volle breedte).
+9. **Trust-regel:** Made in Italy · Free Returns & Exchanges · Secure Payments.
+10. "Try before you buy" (thuis passen, alleen betalen wat je houdt).
+11. **Korte beschrijving** (1–2 zinnen, ambacht + materiaal) + **bullets** (samenstelling 85/15, one-piece collar, parelmoer knopen, voorgewassen, made in Italy) + "Read more".
+12. **"Style with"**: 3 bijpassende stukken (chino, riem, cardigan) elk met foto, naam + materiaal + kleur, prijs en eigen **Add to cart** = Shop the Look op de productpagina.
+13. **"You may like"**: carrousel met verwante modellen, toont "11 colours" per product i.p.v. prijs.
+Kern: rustig, weinig tekst, alles wat een dure aankoop zeker maakt (fit, maat, materiaal, retour, cadeau) staat direct bij de koopknop.
+
 ## Suitsupply
 - Website blokkeert automatische toegang (403) → niet geanalyseerd.
 
