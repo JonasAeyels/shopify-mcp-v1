@@ -12,6 +12,7 @@ Token Management:
 import collections
 import csv
 import json
+import re
 import os
 import logging
 import time
@@ -47,6 +48,22 @@ mcp = FastMCP("shopify_mcp", host="0.0.0.0", port=PORT, json_response=True)
 # ---------------------------------------------------------------------------
 # Token Manager — handles automatic token lifecycle
 # ---------------------------------------------------------------------------
+
+
+def _readable_error(body: str, limit: int = 600) -> str:
+    """Turn a Shopify error response (JSON or HTML page) into a short readable message."""
+    try:
+        data = json.loads(body)
+        if isinstance(data, dict):
+            parts = [str(data.get(k)) for k in ("error", "error_description", "errors") if data.get(k)]
+            if parts:
+                return " - ".join(parts)[:limit]
+    except (ValueError, TypeError):
+        pass
+    text = re.sub(r"(?is)<(style|script|head)[^>]*>.*?</\1>", " ", body)
+    text = re.sub(r"(?s)<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:limit] or "(empty response)"
 
 class TokenManager:
     """
@@ -141,10 +158,12 @@ class TokenManager:
             )
 
             if resp.status_code != 200:
-                logger.error(f"Token refresh failed ({resp.status_code}): {resp.text[:500]}")
+                reason = _readable_error(resp.text)
+                logger.error(f"Token refresh failed ({resp.status_code}): {reason}")
                 raise RuntimeError(
-                    f"Token refresh failed ({resp.status_code}). "
-                    "Check SHOPIFY_CLIENT_ID and SHOPIFY_CLIENT_SECRET."
+                    f"Token refresh failed ({resp.status_code}): {reason} "
+                    "Check SHOPIFY_STORE, SHOPIFY_CLIENT_ID and SHOPIFY_CLIENT_SECRET, "
+                    "and that the app is installed on this store."
                 )
 
             data               = resp.json()
