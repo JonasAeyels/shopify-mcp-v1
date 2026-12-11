@@ -32,6 +32,18 @@
 - Merknaam nergens hardcoded in teksten → naamswissel = alleen winkelnaam/logo aanpassen.
 - **Nieuwe collecties** (leeg, gepubliceerd op Online Store): shirts, polos, knitwear, trousers, loafers, the-looks. Oude collecties (tops, bottoms, shoes, men, women) en live menu's (main-menu, footer) ongewijzigd voor live Dawn.
 
+### Homepage (stap 3, 11/12 — eerste versie op werkthema, gebaseerd op Aurélien)
+Volgorde (templates/index.json): 
+1. Hero (image-banner, donker): "The New Season" / "Refined essentials for the modern gentleman." / knop "Discover the collection" — beeld/video nog toe te voegen.
+2. New Arrivals (slider, staande foto's, 4 kolommen) — collectie nog niet gekozen (placeholders).
+3. Shop by category: Shirts, Polos, Knitwear, Trousers, Loafers (staande beelden, 5 kolommen).
+4. Colour of the Season (rich-text, steenkleur schema 2): label + titel "Midnight Navy" (placeholder) + sfeertekst + knop "Shop the colour".
+5. Kleur-producten (multicolumn, 4 staande beelden, zelfde achtergrond): The Overshirt / The Knit / The Trouser / The Loafer (placeholders).
+6. Shop the Look (beeld + tekst): "The Weekend Look" → collectie the-looks.
+7. The House (merktekst): "Quiet luxury, made to last" → knop "Our story".
+8. Voordelenbalk (3 kolommen): Complimentary shipping (>€300) · Your local currency · Timeless quality. Geen retourbelofte.
+Alle teksten zijn placeholders zonder merknaam. Eigenaar: "1 op 1 kopiëren werkt bij dit businessmodel niet" → homepage wordt nog aangepast.
+
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
 

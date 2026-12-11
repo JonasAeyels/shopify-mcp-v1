@@ -72,3 +72,7 @@
 
 ## 2026-12-11 — Aurélien-homepage als voorbeeld
 - Eigenaar vindt de homepage van aurelien-online.com "meeeeega clean" en rustgevend, vooral de sectie "Colour of the Season – Sargasso Blue". Opbouw geanalyseerd → competitors.md. Dient als basis voor onze homepage (stap 3).
+
+## 2026-12-11 — Stap 3: homepage eerste versie
+- Eigenaar akkoord met homepage-opbouw naar Aurélien-voorbeeld, maar: "daarna gaan we ze nog aanpassen want 1 op 1 kopiëren werkt bij dit businessmodel niet".
+- Gebouwd op werkthema: hero, New Arrivals, Shop by category, Colour of the Season (+4 kleurproducten), Shop the Look, The House, voordelenbalk. Placeholders voor beelden/teksten. Details: store-build.md.
