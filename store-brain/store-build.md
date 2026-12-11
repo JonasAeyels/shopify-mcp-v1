@@ -15,6 +15,9 @@
 - Beslissing eigenaar: starten met een **gratis thema** → **Dawn**. Impulse is niet gekocht (geüpload door derde, geen licentie) → niet gebruiken.
 - Werkwijze: bouwen op een niet-gepubliceerde kopie, pas live na akkoord eigenaar.
 
+## Producten
+- Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
+
 ## Huidige stand Markets (11/12)
 - Market **Verenigd Koninkrijk** (GB), actief, GBP.
 - Market **International** (handle international, gid://shopify/Market/128941392202), actief: 219 landen (worldwide − uitsluitlijst), lokale valuta aan, basis GBP, afronding uit.

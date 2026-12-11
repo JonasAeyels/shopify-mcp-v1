@@ -3,7 +3,8 @@
 - [x] Theme: gratis thema (Dawn of ander gratis Shopify-thema)
 - [x] Impulse niet gekocht → Dawn
 - [x] Dames gearchiveerd (9). Over: 11 heren actief + 3 draft.
-- [ ] Blijven de huidige herenproducten (prijzen ±£35–55) of komt er een nieuw high-ticket assortiment?
+- [x] Nieuw high-ticket assortiment komt (huidige = test voor Google)
+- [ ] Wat met de 11 actieve test-herenproducten tot het nieuwe assortiment er is?
 - [x] Markten: worldwide behalve oorlogslanden
 - [x] Valuta: elke klant betaalt in eigen lokale valuta
 - [x] Uitsluitlijst landen (zie operations.md)

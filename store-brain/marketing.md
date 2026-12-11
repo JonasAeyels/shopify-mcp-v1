@@ -8,3 +8,4 @@
 
 ## Kanalen
 - Verkoop via Meta (Facebook/Instagram ads).
+- Google Shopping eerder geprobeerd met test-assortiment: Google Merchant Center niet goedgekeurd → focus op Meta.
