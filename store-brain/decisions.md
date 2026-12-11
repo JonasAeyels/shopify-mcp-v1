@@ -44,3 +44,4 @@
 - **Kortingsbeleid: nooit korting**, alleen op speciale dagen (Black Friday e.d.). Volle prijs = standaard.
 - **Packaging:** eigenaar bekijkt premium packaging met de supplier → sterke customer experience → returning customers.
 - Huidige 23 producten (vendor Foxistore): 11 heren actief (bomber, loafers, corduroy/straight trousers, chelsea boots, zip-up jacket), 3 heren draft (casual/printed/waffle jackets), 9 dames actief (jackets, ankle boots, trousers, top). Dames past niet bij menswear-focus → beslissing eigenaar nodig.
+- **Packaging (start): geen box** (te zwaar/duur om te verzenden). Wel: mooie verzendzak met logo/naam + tissue-papier dat de kleding bedekt. Box mogelijk later.

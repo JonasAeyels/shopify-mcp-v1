@@ -10,7 +10,9 @@
 - Geen kortingen, enkel op speciale dagen (BF e.d.).
 
 ## Packaging
-- Premium packaging via de supplier (in uitwerking door eigenaar) – doel: unboxing-ervaring, returning customers.
+- Doel: unboxing-ervaring, returning customers.
+- **Start:** geen box (zwaar/duur). Branded verzendzak met logo/naam + tissue-papier rond de kleding. Box eventueel later.
+- Let op: logo/naam op de zak pas laten drukken ná definitieve merknaam (Foxistore is tijdelijk).
 
 ## Markten
 - Worldwide verkopen, behalve uitgesloten landen.

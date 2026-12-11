@@ -8,7 +8,7 @@
 - [x] Uitsluitlijst landen (zie operations.md)
 - [ ] Welke talen (vertalingen)?
 - [~] Doelgroep: menswear (leeftijd nog te bepalen)
-- [ ] Packaging-concept (eigenaar met supplier)
+- [x] Packaging start: branded zak + tissue (geen box)
 - [ ] Productcategorieën en prijsrange
 - [ ] Definitieve merknaam (na review)
 - [ ] Stijl (quiet luxury, streetwear, ...)
