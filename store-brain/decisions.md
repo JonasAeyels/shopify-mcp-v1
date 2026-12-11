@@ -5,3 +5,4 @@
 - Werkwijze: Claude helpt met alles (code + strategie), stelt vragen één voor één, slaat alles op in `store-brain/`. Later wordt hieruit een agent-team gebouwd.
 - Store = UK Foxistore (foxistore.com). Daar bouwen we de high-ticket store in.
 - Markten: worldwide, behalve landen in oorlog.
+- Eigenaar wil Markets + lokale valuta's aanzetten. Kan (nog) niet via de MCP: geen Markets-tools en geen `write_markets` scope. Eigenaar doet het manueel via Settings → Markets; optie: Markets-tools aan `server.py` toevoegen (GraphQL) voor het agent-team.
