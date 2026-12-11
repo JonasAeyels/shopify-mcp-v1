@@ -20,4 +20,5 @@
 
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
 _De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._
+- [ ] Stoffen/leveranciers: welke stoffen en welke leveranciers gebruikt hij voor high ticket zonder veel refunds?
 - [ ] Retourbeleid: gratis retour aanbieden? Zo ja, binnen hoeveel dagen (Luca Faloni: gratis, 60 dagen wereldwijd; Maen Donati 30; Aurélien 14)?

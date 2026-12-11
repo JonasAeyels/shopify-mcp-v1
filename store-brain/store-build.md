@@ -47,6 +47,16 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
 
+### Stofrichtlijn (11/12) — kwaliteit, weinig refunds
+- Eigenaar: low-ticket = vooral polyester = lage kwaliteit. Nieuw assortiment: **natuurlijke stoffen als hoofdstof**.
+- Shirts: 100% katoen (poplin, oxford, twill; liefst lange vezel: Egyptisch/Supima), linnen of katoen-linnen voor zomer.
+- Polo's: katoen piqué of gemerceriseerd katoen; gebreide polo's in katoen of katoen-zijde.
+- Knitwear: merinowol (extra fine), katoen-kasjmier of kasjmier. Géén acryl "cashmere feel".
+- Broeken: wol (tropical wool), katoen twill/chino met 2–3% elastaan, linnen(-mix).
+- Schoenen: echt leer/suède, geen PU.
+- Kleine % elastaan/polyamide in een mix is oké (comfort, pasvorm); polyester als hoofdstof niet.
+- Altijd: staal bestellen, label checken (samenstelling + stofgewicht/GSM), wastest (krimp/pilling), eerlijke foto's + maattabel + stof en onderhoud op de productpagina.
+
 ## Huidige stand Markets (11/12)
 - Market **Verenigd Koninkrijk** (GB), actief, GBP.
 - Market **International** (handle international, gid://shopify/Market/128941392202), actief: 219 landen (worldwide − uitsluitlijst), lokale valuta aan, basis GBP, afronding uit.

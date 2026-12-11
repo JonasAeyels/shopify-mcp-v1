@@ -125,3 +125,7 @@
 
 ## 2026-12-11 — Productfoto's zoals Luca Faloni + beschrijving in uitklapper
 - Eigenaar (screenshot Luca Faloni): productfoto's moeten zo — kleine foto's links, grote foto met pijltjes; foto's kleiner zodat er meer ruimte is voor de tekst; beschrijving in een uitklapper boven Shipping enz. → Doorgevoerd in BRAND BUILD (pdp-gallery snippet, media medium, Description-uitklapper, icoontjes weg).
+
+## 2026-12-11 — Stofkeuze: weg van polyester
+- Eigenaar: "low ticket wordt meest polyester verzonden = low quality. Naar welke stof moeten we kijken om kwaliteit te sturen zonder te veel refunds?" → Richtlijn natuurlijke stoffen per categorie vastgelegd in store-build.md (Producten → Stofrichtlijn). Vraag over stoffen/leveranciers toegevoegd aan mentorlijst.
+- Eigenaar zei "oke" op: links alleen foto's van de gekozen kleur tonen (zoals Luca Faloni). → To-do productpagina.
