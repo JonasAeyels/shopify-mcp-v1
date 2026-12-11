@@ -116,3 +116,6 @@
 
 ## 2026-12-11 — Plan: Gemini-koppeling voor beelden
 - Eigenaar: "morgen gaan we de connectie met Gemini in orde brengen zodat je ook foto's kan maken en ineens kan uploaden in het thema." → Morgen: Gemini (beeldgeneratie) koppelen, daarna echte modelbeelden/banners genereren en via staged upload + fileCreate in het thema zetten.
+
+## 2026-12-11 — Stap 4 productpagina gebouwd (werkversie)
+- Productpagina in BRAND BUILD naar Luca Faloni-opbouw: grote foto's links, info rechts (sticky), View all colours at once, Style with (metaveld custom.style_with), You may like. Geen retour-/cadeauclaims tot die beslist zijn. Details → store-build.md.

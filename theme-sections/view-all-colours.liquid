@@ -19,7 +19,7 @@
   <style>
     .vac-trigger { background: none; border: 0; padding: 0; margin: .4rem 0 1.6rem; font: inherit; font-size: 1.25rem; letter-spacing: .06em; color: rgb(var(--color-foreground)); text-decoration: underline; text-underline-offset: .35rem; cursor: pointer; opacity: .85; }
     .vac-trigger:hover { opacity: 1; }
-    dialog.vac { border: 0; padding: 0; width: min(110rem, 94vw); max-height: 90vh; background: rgb(var(--color-background)); color: rgb(var(--color-foreground)); }
+    dialog.vac { position: fixed; inset: 0; margin: auto; border: 0; padding: 0; width: min(110rem, 94vw); max-height: 90vh; background: rgb(var(--color-background)); color: rgb(var(--color-foreground)); }
     dialog.vac::backdrop { background: rgba(28, 26, 23, .45); }
     .vac__head { display: flex; justify-content: space-between; align-items: center; padding: 2.4rem 3.2rem; border-bottom: 1px solid rgba(var(--color-foreground), .08); position: sticky; top: 0; background: inherit; z-index: 1; }
     .vac__title { margin: 0; font-size: 2.2rem; }

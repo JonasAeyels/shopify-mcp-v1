@@ -74,8 +74,17 @@ Alle teksten zijn placeholders zonder merknaam. TIJDELIJK gevuld met test-produc
 - Color swatches in brand-stijl
 - Size charts in brand-stijl
 - Alles wat een store "brand-waardig" maakt
+- **View all colours at once** op de productpagina (Luca Faloni-stijl, gekozen 11/12)
 
 ### Custom secties (11/12) — bron ook in repo `theme-sections/`
 - **colour-story** (`sections/colour-story.liquid`): Aurélien-opbouw "Colour of the Season". Links 70%: label + titel + sfeertekst + knop gecentreerd met veel witruimte, daaronder 4 staande productfoto's (product_list). Rechts 30%: grote staande sfeerfoto (image_picker). Instelbaar in de editor. Nu: "Sand & Stone", schema 2, 4 test-producten, grote foto = studio beige broek.
+- **view-all-colours** (`snippets/view-all-colours.liquid`): knop "View all colours at once" onder de maten → venster met per kleur een foto (4 naast elkaar, mobiel 2). Klik = die kleur. Huidige kleur onderstreept, uitverkocht vervaagd. Werkt automatisch bij elk product met een optie Color/Colour/Kleur.
+- **style-with** (`sections/style-with.liquid`): "Complete the look · Style with" onder het product, max 4 producten met maatkeuze + Add to cart. Producten per product instelbaar via metaveld `custom.style_with` (productlijst, in Shopify-admin bij het product). Reserve: producten gekozen in de editor.
+
+### Stap 4 — Productpagina (11/12, klaar in werkversie)
+- Opbouw (Luca Faloni): grote foto's onder elkaar links, info rechts blijft staan bij scrollen. Rechts: titel · prijs · kleur + maat (knoppen) · **View all colours at once** · Add to cart (zand) · vertrouwensregel (gratis verzending >€300 · veilig betalen · lokale munt) · beschrijving · uitklapper "Size & fit" · uitklapper "Shipping & delivery".
+- Daaronder: **Style with** (schema 2) → **You may like** (aanbevolen producten, 4 naast elkaar).
+- Bewust weggelaten tot beslist: retourbelofte en cadeauverpakking.
+- Style with ingevuld voor 5 test-producten; andere producten tonen niets tot het metaveld ingevuld is.
 - Homepage-volgorde nu: hero (stilleven loafers, teruggezet) · New Arrivals · Shop by category · **Colour story** · Shop the Look · The House · voordelen.
 - **Knoppen** (schema 1 en 2): zandkleur #CCC2A7 met witte tekst (zoals Aurélien), niet meer zwart.
