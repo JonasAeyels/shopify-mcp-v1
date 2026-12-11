@@ -11,8 +11,10 @@
 - Credentials moeten in Railway staan (SHOPIFY_ACCESS_TOKEN of SHOPIFY_CLIENT_ID/SECRET).
 
 ## Huidige stand Markets (11/12)
-- 1 market: Verenigd Koninkrijk (GB), actief.
-- Valuta: alleen GBP. Taal: alleen English.
+- Market **Verenigd Koninkrijk** (GB), actief, GBP.
+- Market **International** (handle international, gid://shopify/Market/128941392202), actief: 219 landen (worldwide − uitsluitlijst), lokale valuta aan, basis GBP, afronding uit.
+- 100 valuta's actief. ±30 landen vallen terug op GBP (valuta niet ondersteund door betaalprovider: BR, MX, ZA, NO, TR, AR, CL, CO, KW, OM, JO, GE, GH, ...).
+- Taal: alleen English (nog geen vertalingen).
 - Domeinen (alle en, aan geen market gekoppeld): foxistore.com, studioalua.com, moondistricts.myshopify.com, yhnfvn-df.myshopify.com.
 - 23 producten, 0 orders.
 

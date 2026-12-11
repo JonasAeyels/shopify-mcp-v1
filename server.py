@@ -1096,7 +1096,10 @@ async def shopify_list_markets(params: EmptyInput) -> str:
 async def _all_country_codes() -> List[str]:
     resp = await _graphql('query { __type(name: "CountryCode") { enumValues { name } } }')
     values = (((resp.get("data") or {}).get("__type") or {}).get("enumValues")) or []
-    return [v["name"] for v in values if v["name"] != "ZZ"]   # ZZ = "unknown region"
+    # ZZ = "unknown region"; BV/HM (uninhabited) and AN (dissolved) exist in the enum
+    # but marketCreate rejects them with UNSUPPORTED_COUNTRY_REGION.
+    unsupported = {"ZZ", "BV", "HM", "AN"}
+    return [v["name"] for v in values if v["name"] not in unsupported]
 
 
 async def _countries_in_other_markets(skip_market_id: Optional[str] = None) -> set:
