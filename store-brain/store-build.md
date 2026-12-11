@@ -14,6 +14,15 @@
 - Dawn = live (MAIN). Niet gepubliceerd: "FOXISTORE" = Impulse 8.0.0 (premium, Archetype; licentie onbekend) (10/11), "Kopie van Dawn" = Dawn 16.2.0 (24/11).
 - Beslissing eigenaar: starten met een **gratis thema** → **Dawn**. Impulse is niet gekocht (geüpload door derde, geen licentie) → niet gebruiken.
 - Werkwijze: bouwen op een niet-gepubliceerde kopie, pas live na akkoord eigenaar.
+- **Werkthema: "BRAND BUILD (werkversie)"** = kopie van Dawn, gid://shopify/OnlineStoreTheme/214729490762, NIET gepubliceerd. Preview: Admin → Online Store → Thema's → BRAND BUILD → Voorbeeld.
+
+### Basisstijl (stap 1, 11/12 — toegepast op werkthema)
+- Kleurschema's: 1 = crème #F7F4EE + bijna-zwart #1C1A17 (standaard); 2 = licht steen #EFEAE1; 3 = taupe #8A7B6A met crème tekst; 4 = bijna-zwart met crème tekst; 5 = donkerbruin #3B3029.
+- Lettertypes: titels **Cormorant** (serif, gewicht 500, schaal 115%), tekst **Jost** (strakke sans).
+- Knoppen, variant-knopjes, invoervelden, badges: rechthoekig (radius 0). Knop = bijna-zwart met crème tekst.
+- Paginabreedte 1400px, sectie-ruimte 40px, productgrid 16/32px witruimte, kaarten op crème zonder rand/schaduw.
+- Winkelwagen = drawer (schuift in), prijs zichtbaar in zoeksuggesties, valutacode zichtbaar.
+- Logo/naam nog niet ingesteld (tijdelijke naam) → later in theme-instellingen, op één plek.
 
 ## Producten
 - Huidige herenproducten (£35–55) = test-assortiment voor Google; wordt vervangen door nieuwe high-ticket productmix.
