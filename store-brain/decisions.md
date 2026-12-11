@@ -140,3 +140,7 @@
 
 ## 2026-12-11 — Plan morgen: productresearch → Excel → listen
 - Eigenaar: geen concept nu. Morgen doet eigenaar productresearch en levert een **Excel-sheet** met producten die Claude mag listen. Claude maakt per product foto's met Gemini (na koppeling) en we laden ze samen op in Shopify.
+
+## 2026-12-12 — Gemini-koppeling
+- Gemini API-sleutel opgeslagen als network secret op de omgeving "shopify-mcp-v1" (host generativelanguage.googleapis.com, Authorization: Bearer → OpenAI-compatibel endpoint `/v1beta/openai/`). Sleutel werkt (70 modellen zichtbaar, o.a. gemini-3-pro-image, gemini-3.1-flash-image).
+- Beelden maken lukt nog niet: free tier heeft 0 quota voor beeldmodellen (429 RESOURCE_EXHAUSTED). → Eigenaar moet in Google AI Studio billing koppelen. Abonnement van de Gemini-app geldt niet voor de API.
