@@ -51,3 +51,5 @@
 - **Assortiment:** shirts, polo's, broeken, knitwear, loafers. **Prijsklasse €150–800.** Doelgroep: echt high-end klanten.
 - Shipping competitors onderzocht (zie competitors.md): Aurélien gratis vanaf €500 + vast tarief per regio (€5,95–24,95); Maen Donati gratis vanaf $350/€300/£250; Pirloni gratis vanaf €50 (NL/BE altijd). Suitsupply blokkeert scraping.
 - **Shippingbeleid (eigenaar):** gratis verzending vanaf **€300**; daaronder vast **€15 Europa** en **€25 rest van de wereld** per order. (Nog in te stellen in Shopify; base currency is GBP → omrekening nodig.)
+- Verzendkost supplier nog onbekend; eigenaar past tarieven aan na eerste verkopen.
+- Ontdekt: verzendprofiel had alleen GB (gratis) → International-klanten konden niet afrekenen. **Verzending ingesteld** (General profile): zone **Europe** (GB + EU/EER + CH + Balkan, zonder RU/UA/BY) en zone **Rest of World**. Per zone: Complimentary Shipping vanaf £246 (≈€300), Standard Shipping £12,30 (≈€15) Europa / £20,50 (≈€25) rest. Bedragen in GBP omdat de store-valuta GBP is (koers 11/12 ±1,222 EUR/GBP) → in euro schommelen ze licht met de wisselkoers.
