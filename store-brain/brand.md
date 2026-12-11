@@ -8,7 +8,7 @@
 ## Inspiratie / competitors
 - **Suitsupply** – tailoring, sterke productpagina's, maattabellen, fit-uitleg, premium fotografie.
 - **Aurélien** – old money / quiet luxury, rustige kleuren, tijdloze basics, sterke brand-story.
-- (meer competitors volgen van eigenaar)
+- **"maendonati"** – competitor (exacte naam/website te bevestigen).
 
 ## Stijl
 - Richting: quiet luxury / old money (af te leiden uit inspiratie; te bevestigen).

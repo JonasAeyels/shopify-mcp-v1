@@ -36,3 +36,4 @@
 - Impulse (thema "FOXISTORE") is **niet gekocht** — door iemand anders geüpload, geen licentie → niet gebruiken. **We bouwen op Dawn** (gratis), op een niet-gepubliceerde kopie.
 - **Naam: Foxistore is tijdelijk.** Iemand gaat de store reviewen onder de huidige naam; vóór de echte launch verandert de naam, zodat de reviewer de definitieve store niet kent (geen rechtstreekse concurrentie). → Bouwen met naam/logo/domein makkelijk vervangbaar (naam centraal in thema-instellingen, geen naam hardcoded in teksten/afbeeldingen).
 - **Inspiratie-brands: Suitsupply en Aurélien** (eigenaar). Eigenaar heeft nog meer competitors om naar te kijken. Stijlrichting die daaruit volgt: quiet luxury / old money, verzorgd en tijdloos (interpretatie Claude, te bevestigen samen met de lijst).
+- Competitors volgens eigenaar: **Aurélien** en **"maendonati"** (exacte naam/link te bevestigen), naast inspiratie Suitsupply.
