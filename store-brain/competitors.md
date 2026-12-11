@@ -26,6 +26,20 @@
 - UK: Delivery Duties Paid (geen extra kosten voor klant). Buiten EU: btw terugbetaald.
 - Retour: 14 dagen; bij retour onder de €500-drempel wordt de verzendkost van de terugbetaling afgetrokken.
 
+## Luca Faloni — lucafaloni.com/en/gb (tip eigenaar, 11/12: "goede store volgens iemand die succesvol is in high ticket fashion")
+- Italiaanse luxe menswear, "Made in Italy", eigen site (Next.js + Storyblok, geen Shopify). Fysieke winkels (o.a. Londen).
+- **Prijzen (GBP):** knitwear £280–525 (mediaan ±£335; 2-ply cashmere, silk-cashmere), shirts/tops £125–345 (mediaan ±£175), broeken £130–295 (mediaan ±£188), accessoires/schoenen £110–325 (leder, cashmere). → zelfde prijsklasse als ons doel (€150–800).
+- **Assortiment op materiaal:** elk product = model + materiaal (bv. "Zip Cardigan – 2-Ply Cashmere"), veel kleuren per model (tot 10–12), kleurnamen als "Camel Beige", "Chocolate Brown", "Midnight Blue". Rustig, aards kleurenpalet.
+- **Menu:** Knitwear, Shirts & Tops, Trousers, Outerwear, Tailoring, Accessories & Shoes, Gifts, **Looks**, About, Stores. Featured collecties per seizoen (Zip Layers, Winter Shirts).
+- **Aankondigingsbalk:** "Free Express Shipping Above £300 – Free 60 Day Returns" (+ Xmas-deadline).
+- **Verzending:** gratis express vanaf **£300**, daaronder ±£10 (UK); alles express (1–2 werkdagen), verzonden vanuit Italië, VAT inbegrepen, geen invoerrechten.
+- **Retour:** **gratis retour & ruilen wereldwijd, 60 dagen**, via retourportaal met prepaid label; originele verpakking + dust bag per product.
+- **Kortingen:** **nooit sales, geen Black Friday** ("same fair price all year"). Enige korting: **10% op eerste bestelling bij nieuwsbriefinschrijving**.
+- **Productpagina:** foto's met model in een outfit, naam + materiaal, prijs "VAT included", kleurkeuze met alle kleuren zichtbaar, maten XS–3XL met size guide, "gratis cadeauverpakking + handgeschreven kaartje", trust-regel (Made in Italy · Free Returns & Exchanges · Secure Payments), korte productbeschrijving + bullets (materiaal, gewicht, gauge, herkomst), **"Style with"** (= Shop the Look: shirt, chino, riem, sjaal met eigen add-to-cart), "You may like".
+- **Retentie:** loyaltyprogramma (1 punt per £1, 4 niveaus), cadeaubonnen (digitaal/fysiek), personal styling/advies, verzorgingsgids, journal/blog (cashmere-gids, geschiedenis van de cable knit) voor SEO en merkverhaal.
+- **Betaalmethodes:** Visa, Mastercard, Amex, Apple Pay, iDEAL, Twint (Adyen).
+- **Typografie:** Poppins (sans), veel zwart/wit, accentkleur rood #C9262B (spaarzaam).
+
 ## Suitsupply
 - Website blokkeert automatische toegang (403) → niet geanalyseerd.
 
@@ -37,6 +51,7 @@
 | Pirloni | mediaan ±€90 | NL/BE altijd; EU €50; UK/US/CA/AU $50 | €12,95 / $14,99 |
 
 ## Wat wij overnemen (voorstel)
+- Van Luca Faloni: productnaam = model + materiaal; veel kleuren per model; "Style with"-blok op elke productpagina (onze Shop the Look); USP-balk met gratis verzending + retour; trust-regel onder de koopknop; gratis cadeauverpakking/kaartje als luxe extra; materiaal-/verzorgingsgids en journal voor merkverhaal; later eventueel loyaltyprogramma.
 1. Collecties als benoemde "lines" + "Curated Looks" (shop de complete look) → hogere AOV.
 2. Productpagina: swatches met kleurnaam, fit-advies bij maatkeuze, fit-schaal, maattabel in popup, model-info, accordeons (fit / materiaal & stofgewicht / care / shipping), "Complete the look".
 3. USP-blok: wereldwijde verzending, limited quantity, signature box, 30 dagen retour.

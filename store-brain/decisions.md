@@ -58,3 +58,7 @@
 ## 2026-12-11 — Start bouw: werkthema + basisstijl
 - Eigenaar: "begin met de basisstijl". Dawn gedupliceerd → **"BRAND BUILD (werkversie)"** (gid OnlineStoreTheme/214729490762), niet gepubliceerd. Live Dawn blijft ongewijzigd.
 - **Basisstijl toegepast** (quiet luxury): crème achtergrond #F7F4EE, bijna-zwarte tekst #1C1A17, taupe/bruin accenten, titels Cormorant, tekst Jost, alles rechthoekig, ruimere witruimte, paginabreedte 1400, cart drawer. Details in store-build.md. Wacht op akkoord eigenaar.
+
+## 2026-12-11 — Nieuwe referentie: Luca Faloni
+- Eigenaar deelt **lucafaloni.com** als goede high-ticket store (aanbevolen door iemand die succesvol is in high ticket fashion). Geanalyseerd → competitors.md.
+- Kern: prijzen £110–525 (zelfde klasse als wij), nooit sales/geen BF, gratis express vanaf £300, gratis retour 60 dagen, "Style with" op elke productpagina, model + materiaal als productnaam, loyaltyprogramma. Enige korting: 10% bij nieuwsbriefinschrijving.
