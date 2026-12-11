@@ -1,6 +1,8 @@
 # Open vragen
 - [x] Store: UK Foxistore
-- [ ] Welk theme? Wat staat er nu in de store (producten, andere niche)?
+- [x] Theme: gratis thema (Dawn of ander gratis Shopify-thema)
+- [ ] Impulse (thema FOXISTORE) ooit gekocht?
+- [ ] Wat staat er nu in de store (23 producten: welke niche)?
 - [x] Markten: worldwide behalve oorlogslanden
 - [x] Valuta: elke klant betaalt in eigen lokale valuta
 - [x] Uitsluitlijst landen (zie operations.md)

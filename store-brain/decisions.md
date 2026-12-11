@@ -31,3 +31,5 @@
 - **Eigenaar: betalingen via Shopify Payments.** Check: de lijst beschikbare valuta's van de store bevat o.a. geen BRL, MXN, ZAR, NOK, TRY, ARS, CLP, COP — Shopify biedt ze nu niet aan (geen digitale wallets actief → Shopify Payments lijkt nog niet geactiveerd). Na activatie valuta-lijst opnieuw checken; market International staat al op lokale valuta.
 - Start store-bouw. Werkwijze: eigenaar zegt wat er moet gebeuren, Claude bouwt via de MCP (thema-code, pagina's, producten, collecties, menu's, metafields, vertalingen, kortingen, markets). Wat via de Shopify-admin moet (apps installeren, Shopify Payments, domeinen, thema kopen, abonnementen) doet de eigenaar.
 - Thema's in de store: **Dawn** (live/MAIN), "FOXISTORE" (niet gepubliceerd, laatst gewijzigd 10/11), "Kopie van Dawn" (niet gepubliceerd, 24/11).
+- **Eigenaar: start met een gratis thema** (nu geen geld voor premium thema).
+- Ontdekt: thema "FOXISTORE" = **Impulse 8.0.0** (Archetype Themes, premium/betalend), niet gepubliceerd. "Kopie van Dawn" = Dawn 16.2.0. Onbekend of Impulse ooit gekocht is (dan gratis te gebruiken) of enkel een proefversie is.
