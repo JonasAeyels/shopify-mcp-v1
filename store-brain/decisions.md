@@ -109,3 +109,7 @@
 
 ## 2026-12-11 — Luca Faloni-productpagina als voorbeeld
 - Eigenaar: productpagina van Luca Faloni (white cashmere-cotton shirt) is "echt niet normaal goed". Opbouw geanalyseerd → competitors.md. Basis voor onze productpagina (stap 4).
+
+## 2026-12-11 — "View all colours at once" komt er
+- Eigenaar over de knop "View all colours at once" van Luca Faloni: "crazy, zo wil ik het ook gaan doen". → Onze productpagina krijgt een knop die alle kleuren van een product in één overzicht toont (foto per kleur, klik = die kleur kiezen).
+- Start stap 4: productpagina naar Luca Faloni-opbouw.
