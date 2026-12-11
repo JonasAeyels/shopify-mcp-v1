@@ -29,3 +29,5 @@
 - Let op: ±30 landen krijgen toch GBP omdat de betaalprovider hun valuta niet ondersteunt voor deze store, o.a. Brazilië, Mexico, Zuid-Afrika, Noorwegen, Turkije, Argentinië, Chili, Colombia, Koeweit, Oman, Jordanië, Georgië, Ghana.
 - `server.py`: create_market filtert BV/HM/AN nu zelf weg (gaven UNSUPPORTED_COUNTRY_REGION).
 - **Eigenaar: betalingen via Shopify Payments.** Check: de lijst beschikbare valuta's van de store bevat o.a. geen BRL, MXN, ZAR, NOK, TRY, ARS, CLP, COP — Shopify biedt ze nu niet aan (geen digitale wallets actief → Shopify Payments lijkt nog niet geactiveerd). Na activatie valuta-lijst opnieuw checken; market International staat al op lokale valuta.
+- Start store-bouw. Werkwijze: eigenaar zegt wat er moet gebeuren, Claude bouwt via de MCP (thema-code, pagina's, producten, collecties, menu's, metafields, vertalingen, kortingen, markets). Wat via de Shopify-admin moet (apps installeren, Shopify Payments, domeinen, thema kopen, abonnementen) doet de eigenaar.
+- Thema's in de store: **Dawn** (live/MAIN), "FOXISTORE" (niet gepubliceerd, laatst gewijzigd 10/11), "Kopie van Dawn" (niet gepubliceerd, 24/11).

@@ -10,6 +10,10 @@
 - Naam: **Claude agent all** (handle `claude-agent-all`, Dev Dashboard). **Volledige toegang** (beslissing eigenaar). Werkt sinds 11/12; Railway gebruikt SHOPIFY_CLIENT_ID/SECRET van deze app.
 - Credentials moeten in Railway staan (SHOPIFY_ACCESS_TOKEN of SHOPIFY_CLIENT_ID/SECRET).
 
+## Thema's (11/12)
+- Dawn = live (MAIN). Niet gepubliceerd: "FOXISTORE" (10/11), "Kopie van Dawn" (24/11).
+- Werkwijze: bouwen op een niet-gepubliceerde kopie, pas live na akkoord eigenaar.
+
 ## Huidige stand Markets (11/12)
 - Market **Verenigd Koninkrijk** (GB), actief, GBP.
 - Market **International** (handle international, gid://shopify/Market/128941392202), actief: 219 landen (worldwide − uitsluitlijst), lokale valuta aan, basis GBP, afronding uit.
