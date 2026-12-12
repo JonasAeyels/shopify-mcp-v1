@@ -23,6 +23,9 @@
   - Excel mag minimaal zijn (link + kleuren + maten); Claude leest stof enz. zelf van de AliExpress-pagina. aliexpress.com staat nog niet in de toegelaten hosts van de omgeving → morgen toevoegen; als AliExpress automatische bezoekers blokkeert: screenshots als plan B.
 - [ ] Gemini-koppeling voor beelden.
 
+## Tools beeld/video (12/12)
+- [ ] Hoe koppelen we Weavy.ai (foto's) en Higgsfield (video's) aan Claude? Via Composio of rechtstreeks (API-sleutel)?
+
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
 _De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._
 - [ ] Stoffen/leveranciers: welke stoffen en welke leveranciers gebruikt hij voor high ticket zonder veel refunds?

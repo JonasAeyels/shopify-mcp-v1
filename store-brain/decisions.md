@@ -156,3 +156,4 @@
 
 ## 2026-12-12 — Andere weg: Composio voor connecties
 - Eigenaar: "we gaan composio gebruiken voor de connecties in claude." → Koppelingen (o.a. Gemini, mogelijk Shopify) via Composio als connector in claude.ai (claude.ai/customize/connectors), daarna nieuwe sessie starten. Huidige Gemini-sleutel (network secret) en Shopify-MCP blijven werken tot de overstap klaar is. Banner-keuze (3 opties gemaakt, aanbevolen nr. 1 villaterras) staat nog open.
+- Eigenaar: "we moeten weavy.ai gebruiken voor foto's enzo, en Higgsfield voor video's." → Beeldtool = **Weavy.ai**, videotool = **Higgsfield**. Gemini-sleutel blijft als reserve. Nog uit te zoeken: hoe Claude Weavy/Higgsfield bereikt (Composio-connector, eigen API/MCP of eigenaar bedient de tool zelf).
