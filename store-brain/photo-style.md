@@ -30,7 +30,17 @@ Eigenaar gaf een voorbeeldset (ONLY "Amour"-trui, damesmode — enkel als **stij
 Kenmerken voorbeeld: effen licht koel-grijze studioachtergrond, zachte gelijkmatige belichting, geen schaduwdrama, natuurlijke huid, rustige neutrale styling (lichtgrijze jeans), consistente kadrering over alle 5 beelden.
 Voor ons: herenmodel 28–40, geen zwart, loafers. **Achtergrond productfoto's: licht koel-grijs (#EDEDEF), zoals het voorbeeld** (eigenaar, 12/12). Zand #EBE6DD blijft enkel de site-kleur.
 
-## 2a. Gezicht afsnijden (eigenaar, 12/12)
+## 2a-0. HUIDIGE STANDAARD (eigenaar, 12/12 — vervangt §2a en §2a-bis voor de hoofdfoto)
+**Volledig hoofd in beeld**, met maximale focus op een echt ogend gezicht. Goedgekeurde basisprompt = "v4":
+
+```
+Unretouched real catalogue photograph for a premium menswear webshop, looks like a genuine studio shoot, not CGI. Model: Black man, about 30, very dark brown skin, short low fade haircut with a crisp hairline, strong defined jawline, high cheekbones, athletic slim build, clean-shaven, calm neutral expression, mouth closed. Skin must look photographically real: visible pores, subtle uneven skin tone, tiny natural imperfections, faint natural sheen only on forehead and nose, no airbrushing, no smoothing, no symmetry perfection, natural asymmetry of the face, realistic eyes with natural catchlights, real individual hairs at the hairline. Framing: head to mid-thigh, front view, upper body turned about 15 degrees, his left hand casually in the trouser pocket, right arm hanging loosely with a slightly bent elbow, relaxed shoulders. He wears exactly the [GARMENT] from the reference image: [GARMENT DETAILS + COLOUR], regular fit, natural soft creases. [TROUSERS, e.g. Ecru off-white pleated wool trousers]. Plain seamless light cool grey studio backdrop, soft frontal diffused light, almost no shadow. Muted, true-to-life colours, no HDR, no saturation boost. Shot on Hasselblad medium format, 90mm, f/8, slight natural film grain. Keep the garment's colour and details identical to the reference. No logos, no text, no jewellery, no watch, no black clothing, no plastic or waxy skin.
+```
+Model: Higgsfield `nano_banana_3`, 4:5, 2k, productfoto als `image_references` (0,75 credit). Output soms niet exact 4:5 → bijsnijden.
+Look gebaseerd op type (niet op de persoon) uit een foto van eigenaar; nooit een bestaand gezicht kopiëren.
+Kleur-aandachtspunt: camel kwam telkens te taupe uit → kleur expliciet + nacontrole.
+
+## 2a. Gezicht afsnijden (eigenaar, 12/12) — VERVANGEN door 2a-0 voor hoofdfoto
 
 Eigenaar: "al die brands gebruiken halve gezichten, enkel de kaaklijn". → **Standaard: kadrering vanaf de neus/lippen of kin naar beneden** — ogen nooit in beeld. Kaaklijn, mond, hals en kraag wel zichtbaar.
 Voordelen: geen AI-gezicht (grootste bron van AI-look), geen vast model/gezicht nodig, geen rechtenprobleem, focus op het product.
