@@ -30,6 +30,13 @@ Eigenaar gaf een voorbeeldset (ONLY "Amour"-trui, damesmode — enkel als **stij
 Kenmerken voorbeeld: effen licht koel-grijze studioachtergrond, zachte gelijkmatige belichting, geen schaduwdrama, natuurlijke huid, rustige neutrale styling (lichtgrijze jeans), consistente kadrering over alle 5 beelden.
 Voor ons: herenmodel 28–40, geen zwart, loafers. Achtergrondkleur: zie open vraag (zand #EBE6DD vs. licht grijs zoals voorbeeld).
 
+## 2b. Altijd referentiebeelden van modellen (mentor-regel, 12/12)
+
+Mentor: "telkens image references van modellen, anders wordt het te AI". → Elke generatie krijgt naast de productfoto **ook een of meer echte foto's als referentie** voor pose, kadrering, licht en huid.
+- **Pose/licht/kadrering**: echte studiofoto's (zoals de voorbeeldset van eigenaar) als compositie-referentie. Niet het gezicht of merk van iemand anders overnemen.
+- **Gezicht/model**: één vast model voor alle producten. Bron: (a) Higgsfield Soul-character getraind op 5–20 foto's van een model waarvoor we de rechten hebben (eigen shoot, betaalde stock met commerciële licentie, of een model dat toestemming geeft), of (b) een AI-gezicht dat we één keer maken en daarna als vaste referentie hergebruiken. Nooit het gezicht van een bestaand persoon/merkmodel zonder toestemming.
+- Referentie-bibliotheek bewaren in `store-brain/assets/refs/` (pose_1 … pose_5 volgens de 5-beeldenset).
+
 ## 3. Weave-workflow (voorstel)
 
 **Claude ↔ Weave (12/12, mentor-tip, bevestigd via zoekopdracht):** Weave-modellen zijn aan te sturen vanuit Claude via de **officiële Figma MCP-connector** (mcp.figma.com). Vereist: Weave-account gekoppeld aan Figma-account (Weave → Settings & Billing → Profile → Linked accounts), Figma-connector toegevoegd in Claude, en een betaald Weave-plan (Starter of hoger). Runs gebruiken Weave-credits.
