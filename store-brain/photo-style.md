@@ -1,0 +1,74 @@
+# Fotostijl & prompts (Figma Weave)
+
+_Opgesteld 12/12. Doel: alle productfoto's ogen als één echte, high-end fotoshoot (niveau Luca Faloni / Aurélien), zonder AI-look. Foto's worden gemaakt door de eigenaar in Figma Weave; Claude verwerkt en uploadt ze._
+
+## 1. Stijlregels (altijd)
+
+| Onderdeel | Regel |
+|---|---|
+| Formaat | **4:5 staand**, minstens 2000 × 2500 px (2K) |
+| Achtergrond studio | Effen warm zand/greige, **#EBE6DD**. Geen grijs, geen wit, geen zwart |
+| Licht | Zacht daglicht van links (groot venster/softbox), zachte schaduwen, geen harde flits |
+| Kleur | Natuurlijk, iets warm. Geen verzadigde kleuren, geen HDR, geen glans |
+| Camera | Medium format of full frame, 80–100 mm, f/5.6–f/8 (alles scherp), ooghoogte |
+| Model | Man 28–40 jaar, verzorgd, natuurlijke huid, rustige uitdrukking, kijkt meestal weg |
+| Styling | Alleen onze kleuren: zand, steen, crème, camel, navy, bruin, olijf. **Geen zwart**, geen logo's |
+| Schoenen | Suède of leren loafers (bruin/taupe), nooit sneakers bij nette broeken |
+| Kleding | Moet **exact** het echte product zijn (kleur, kraag, knopen, stof). Nooit verzinnen |
+| Niet | Geen tekst, watermerk, logo, extra accessoires die we niet verkopen, geen perfect-plastic huid |
+
+## 2. Fotoset per product (per kleur)
+
+1. **Studio – vooraanzicht op model** (hoofdfoto in de shop)
+2. **Studio – zij- of achteraanzicht op model**
+3. **Detail – close-up** stof, kraag, knopen of naad
+4. **Flat lay of opgevouwen** op steen/linnen (zoals de camel polo-test)
+5. _(optioneel, alleen bestsellers)_ **Sfeerbeeld** buiten (terras, Middellandse Zee)
+
+Foto 1–3 zijn verplicht, 4–5 zijn extra.
+
+## 3. Weave-workflow (voorstel)
+
+`Productfoto leverancier (referentie)` → `Achtergrond weg` → `Beeldmodel met referentie (Nano Banana Pro / GPT Image / Flux Kontext)` + `Prompt hieronder` → `Upscale naar 2K–4K` → `Export JPG 4:5`
+
+- Altijd de **echte productfoto** als referentiebeeld meegeven ("image reference").
+- Per kleur apart draaien, met de foto van die kleur als referentie.
+- Vul in de prompts alleen de `[HAAKJES]` in.
+
+## 4. Prompts (Engels, kopiëren en invullen)
+
+### 4.1 Studio – vooraanzicht op model
+```
+High-end e-commerce fashion photograph for a quiet-luxury menswear brand. A well-groomed man in his early thirties, natural skin texture, calm expression, looking slightly away from the camera, stands relaxed against a seamless warm sand backdrop (#EBE6DD). He wears the exact [PRODUCT, e.g. camel merino knitted polo] from the reference image, unchanged in colour, collar, buttons and knit, styled with [STYLING, e.g. cream tailored wool trousers and brown suede loafers]. Full body, centred, front view. Soft diffused daylight from the left, gentle natural shadows. Shot on a medium format camera, 90mm lens, f/8, true-to-life colour, fine grain, real fabric folds and texture. Vertical 4:5. No text, no logos, no watermark, no black clothing.
+```
+
+### 4.2 Studio – zij/achteraanzicht
+```
+Same model, same outfit and same studio as the previous image: seamless warm sand backdrop (#EBE6DD), soft daylight from the left. [Three-quarter side view / back view], hands relaxed, natural stance, showing the fit and drape of the exact [PRODUCT] from the reference image. Medium format, 90mm, f/8, true-to-life colour, fine grain, real fabric texture. Vertical 4:5. No text, no logos, no watermark.
+```
+
+### 4.3 Detail – close-up
+```
+Macro detail photograph of the exact [PRODUCT] from the reference image, focusing on [DETAIL, e.g. the knitted collar and mother-of-pearl buttons]. Soft side daylight revealing the real texture of the [FABRIC, e.g. merino knit], subtle natural imperfections. Warm sand background (#EBE6DD), shallow depth of field, 100mm macro lens, f/4, true-to-life colour, fine grain. Vertical 4:5. No text, no logos.
+```
+
+### 4.4 Flat lay / opgevouwen
+```
+Editorial still life of the exact [PRODUCT] from the reference image, neatly folded on a honed travertine block, late morning sunlight through a window casting soft diagonal shadows. Muted palette of sand, stone and warm cream. Medium format, 80mm, f/5.6, natural colour, fine film grain, real fabric texture. Vertical 4:5. No text, no logos, no props except a small natural stone.
+```
+
+### 4.5 Sfeerbeeld (alleen bestsellers)
+```
+Editorial menswear campaign photograph, quiet luxury, Mediterranean summer. A man in his early thirties wearing the exact [PRODUCT] from the reference image with [STYLING], [SCENE, e.g. standing on a sunlit limestone villa terrace with olive trees and a hazy sea horizon]. Candid, not posed, looking away. Late afternoon golden light. Shot on Kodak Portra 400, 35mm lens, natural grain, authentic skin and fabric texture. Vertical 4:5. Palette of sand, stone, cream and soft blue. No text, no logos, no watermark.
+```
+
+### Negatieve prompt (als Weave dat veld heeft)
+```
+text, logo, watermark, black clothing, sneakers, plastic skin, oversmoothed, CGI, 3D render, oversaturated, HDR, harsh flash, distorted hands, extra fingers, changed garment colour, changed collar, changed buttons, mannequin
+```
+
+## 5. Controle vóór upload (Claude)
+- Kleding = echt product? (kleur, kraag, knopen, stof). Zo niet → afkeuren.
+- Handen, vingers, schoenen normaal?
+- Achtergrond overal dezelfde tint (#EBE6DD) → Claude corrigeert kleine verschillen.
+- Bestandsnaam: `[product-handle]_[kleur]_[1-5].jpg` → Claude koppelt aan juiste variant in Shopify.
