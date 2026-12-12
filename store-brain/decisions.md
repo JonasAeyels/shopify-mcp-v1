@@ -153,3 +153,6 @@
 
 ## 2026-12-12 — Beeldbudget: kosten besparen
 - Eigenaar: "wij doen geen fotoshoots. Enige dat moet gedaan worden is kosten besparen." → Werkwijze: productfoto's = leveranciersfoto's, lokaal (gratis) bewerkt (achtergrond weg, zelfde studio-achtergrond, kleurcorrectie). AI (Gemini 3 Pro, ±€0,13/beeld) alleen voor de paar beelden die het verschil maken: homepagebanner, collectie-/sfeerbanners, eventueel 1 sfeerbeeld per bestseller. Eerst schets met goedkoop model (±€0,04), pas dan Pro. Max 2 Pro-versies per beeld.
+
+## 2026-12-12 — Andere weg: Composio voor connecties
+- Eigenaar: "we gaan composio gebruiken voor de connecties in claude." → Koppelingen (o.a. Gemini, mogelijk Shopify) via Composio als connector in claude.ai (claude.ai/customize/connectors), daarna nieuwe sessie starten. Huidige Gemini-sleutel (network secret) en Shopify-MCP blijven werken tot de overstap klaar is. Banner-keuze (3 opties gemaakt, aanbevolen nr. 1 villaterras) staat nog open.
