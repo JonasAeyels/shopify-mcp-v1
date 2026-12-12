@@ -28,7 +28,7 @@ Eigenaar gaf een voorbeeldset (ONLY "Amour"-trui, damesmode — enkel als **stij
 5. **Packshot**: kledingstuk plat/zwevend zonder model, recht van voor, zelfde lichte achtergrond
 
 Kenmerken voorbeeld: effen licht koel-grijze studioachtergrond, zachte gelijkmatige belichting, geen schaduwdrama, natuurlijke huid, rustige neutrale styling (lichtgrijze jeans), consistente kadrering over alle 5 beelden.
-Voor ons: herenmodel 28–40, geen zwart, loafers. Achtergrondkleur: zie open vraag (zand #EBE6DD vs. licht grijs zoals voorbeeld).
+Voor ons: herenmodel 28–40, geen zwart, loafers. **Achtergrond productfoto's: licht koel-grijs (#EDEDEF), zoals het voorbeeld** (eigenaar, 12/12). Zand #EBE6DD blijft enkel de site-kleur.
 
 ## 2a. Gezicht afsnijden (eigenaar, 12/12)
 
