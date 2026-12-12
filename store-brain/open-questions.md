@@ -25,7 +25,8 @@
 
 ## Tools beeld/video (12/12) — overdracht voor volgende sessie
 - [x] Composio-connector verbonden in claude.ai.
-- [ ] In nieuwe sessie: met COMPOSIO_SEARCH_TOOLS nakijken of Weavy.ai (foto's) en Higgsfield (video's) bestaan in Composio; zo ja koppelen via COMPOSIO_MANAGE_CONNECTIONS (eigenaar logt in). Zo niet: eigen API-sleutel als network secret.
+- [x] Higgsfield (eigen account) gekoppeld via Composio. Weavy zit niet in Composio.
+- [ ] (oud) In nieuwe sessie: met COMPOSIO_SEARCH_TOOLS nakijken of Weavy.ai (foto's) en Higgsfield (video's) bestaan in Composio; zo ja koppelen via COMPOSIO_MANAGE_CONNECTIONS (eigenaar logt in). Zo niet: eigen API-sleutel als network secret.
 - [ ] Homepagebanner kiezen: 3 Gemini 3 Pro-opties gemaakt (1 villaterras = aanbevolen, 2 baai, 3 steegje) — kleine versies bewaard in `store-brain/assets/hero{1,2,3}_s.jpg`.
 - [ ] Productpagina: links alleen foto's van gekozen kleur (eigenaar zei "oke").
 - [ ] Eigenaar levert Excel met producten.
