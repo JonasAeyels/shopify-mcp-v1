@@ -174,3 +174,4 @@
 - 12/12: Eigenaar toont doel-fotoset (5 beelden: halflang voor, pose-close-up, full body voor, full body achter, packshot; zelfde model, effen lichte studio) → vastgelegd in photo-style.md §2 als nieuwe standaard.
 - 12/12: Mentor: "Weavy kan ook met Claude". Bevestigd: via officiële Figma MCP-connector kan Claude Weave-modellen draaien (betaald Weave-plan nodig, Weave-credits). Nog niet gekoppeld.
 - 12/12: Mentor: altijd image references van (echte) modellen meegeven, anders te AI. → Regel §2b in photo-style.md: echte foto's als pose/licht-referentie + één vast model (rechten in orde), referentiebibliotheek in assets/refs/.
+- 12/12: Eigenaar: modelfoto's met **halve gezichten** (enkel kaaklijn, geen ogen) zoals de merken. → Standaard kadrering vanaf lippen/kin, ogen buiten beeld (photo-style.md §2a). Vast gezicht/model niet meer nodig.

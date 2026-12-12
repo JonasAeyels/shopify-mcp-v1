@@ -30,6 +30,13 @@ Eigenaar gaf een voorbeeldset (ONLY "Amour"-trui, damesmode — enkel als **stij
 Kenmerken voorbeeld: effen licht koel-grijze studioachtergrond, zachte gelijkmatige belichting, geen schaduwdrama, natuurlijke huid, rustige neutrale styling (lichtgrijze jeans), consistente kadrering over alle 5 beelden.
 Voor ons: herenmodel 28–40, geen zwart, loafers. Achtergrondkleur: zie open vraag (zand #EBE6DD vs. licht grijs zoals voorbeeld).
 
+## 2a. Gezicht afsnijden (eigenaar, 12/12)
+
+Eigenaar: "al die brands gebruiken halve gezichten, enkel de kaaklijn". → **Standaard: kadrering vanaf de neus/lippen of kin naar beneden** — ogen nooit in beeld. Kaaklijn, mond, hals en kraag wel zichtbaar.
+Voordelen: geen AI-gezicht (grootste bron van AI-look), geen vast model/gezicht nodig, geen rechtenprobleem, focus op het product.
+Promptregel: "cropped just below the eyes / framed from the lips down, eyes out of frame".
+(Gecheckt: Pirloni en Maendonati tonen op de hoofdfoto wél volledige gezichten, maar snijden af bij detail- en pose-shots. Luca Faloni-beelden kon ik niet laden (storyblok-host geblokkeerd).)
+
 ## 2b. Altijd referentiebeelden van modellen (mentor-regel, 12/12)
 
 Mentor: "telkens image references van modellen, anders wordt het te AI". → Elke generatie krijgt naast de productfoto **ook een of meer echte foto's als referentie** voor pose, kadrering, licht en huid.
