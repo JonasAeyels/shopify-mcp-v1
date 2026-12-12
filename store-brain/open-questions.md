@@ -23,8 +23,12 @@
   - Excel mag minimaal zijn (link + kleuren + maten); Claude leest stof enz. zelf van de AliExpress-pagina. aliexpress.com staat nog niet in de toegelaten hosts van de omgeving → morgen toevoegen; als AliExpress automatische bezoekers blokkeert: screenshots als plan B.
 - [ ] Gemini-koppeling voor beelden.
 
-## Tools beeld/video (12/12)
-- [ ] Hoe koppelen we Weavy.ai (foto's) en Higgsfield (video's) aan Claude? Via Composio of rechtstreeks (API-sleutel)?
+## Tools beeld/video (12/12) — overdracht voor volgende sessie
+- [x] Composio-connector verbonden in claude.ai.
+- [ ] In nieuwe sessie: met COMPOSIO_SEARCH_TOOLS nakijken of Weavy.ai (foto's) en Higgsfield (video's) bestaan in Composio; zo ja koppelen via COMPOSIO_MANAGE_CONNECTIONS (eigenaar logt in). Zo niet: eigen API-sleutel als network secret.
+- [ ] Homepagebanner kiezen: 3 Gemini 3 Pro-opties gemaakt (1 villaterras = aanbevolen, 2 baai, 3 steegje) — kleine versies bewaard in `store-brain/assets/hero{1,2,3}_s.jpg`.
+- [ ] Productpagina: links alleen foto's van gekozen kleur (eigenaar zei "oke").
+- [ ] Eigenaar levert Excel met producten.
 
 ## Vragen voor de high-ticket mentor (eigenaar stelt ze zelf)
 _De persoon die succesvol is in high ticket fashion en Luca Faloni aanraadde._
