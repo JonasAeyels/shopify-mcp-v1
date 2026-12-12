@@ -177,3 +177,4 @@
 - 12/12: Eigenaar: modelfoto's met **halve gezichten** (enkel kaaklijn, geen ogen) zoals de merken. → Standaard kadrering vanaf lippen/kin, ogen buiten beeld (photo-style.md §2a). Vast gezicht/model niet meer nodig.
 - 12/12: Eigenaar: productfoto-achtergrond **licht grijs zoals voorbeeld** (#EDEDEF), niet zand. Vraagt 1 testfoto.
 - 12/12: Eigenaar: mond nog te AI; voorbeeld gegeven (kabeltrui, kader snijdt door onderlip, gladgeschoren, hand in zak, licht gedraaid, ecru plooibroek). → Kadrering-norm §2a-bis in photo-style.md.
+- 12/12: Testfoto v3 (kadrering-norm §2a-bis toegepast): kader door onderlip, gladgeschoren, hand in zak, ecru plooibroek, lichtgrijs. Kost 0,75 credit. Let op: output 1817×2193 (niet exact 4:5) → bij upload bijsnijden naar 4:5. Kleur nog iets taupe i.p.v. warm camel.
