@@ -17,17 +17,23 @@ _Opgesteld 12/12. Doel: alle productfoto's ogen als één echte, high-end fotosh
 | Kleding | Moet **exact** het echte product zijn (kleur, kraag, knopen, stof). Nooit verzinnen |
 | Niet | Geen tekst, watermerk, logo, extra accessoires die we niet verkopen, geen perfect-plastic huid |
 
-## 2. Fotoset per product (per kleur)
+## 2. Fotoset per product (per kleur) — DOEL (eigenaar, 12/12)
 
-1. **Studio – vooraanzicht op model** (hoofdfoto in de shop)
-2. **Studio – zij- of achteraanzicht op model**
-3. **Detail – close-up** stof, kraag, knopen of naad
-4. **Flat lay of opgevouwen** op steen/linnen (zoals de camel polo-test)
-5. _(optioneel, alleen bestsellers)_ **Sfeerbeeld** buiten (terras, Middellandse Zee)
+Eigenaar gaf een voorbeeldset (ONLY "Amour"-trui, damesmode — enkel als **stijlvoorbeeld**) als "dit moeten we uiteindelijk bekomen". Per product/kleur 5 beelden, **steeds hetzelfde model**, zelfde studio, zelfde licht:
 
-Foto 1–3 zijn verplicht, 4–5 zijn extra.
+1. **Vooraanzicht, halflang** (hoofd tot heup), recht in de camera, armen los → hoofdfoto
+2. **Pose-close-up**: hoofd licht gedraaid, handen bij kraag/nek → toont kraag en stof van dichtbij
+3. **Volledig lichaam vooraan** (hoofd tot schoenen), bv. armen gekruist → toont pasvorm + styling
+4. **Volledig lichaam achteraan** → toont rugzijde en lengte
+5. **Packshot**: kledingstuk plat/zwevend zonder model, recht van voor, zelfde lichte achtergrond
+
+Kenmerken voorbeeld: effen licht koel-grijze studioachtergrond, zachte gelijkmatige belichting, geen schaduwdrama, natuurlijke huid, rustige neutrale styling (lichtgrijze jeans), consistente kadrering over alle 5 beelden.
+Voor ons: herenmodel 28–40, geen zwart, loafers. Achtergrondkleur: zie open vraag (zand #EBE6DD vs. licht grijs zoals voorbeeld).
 
 ## 3. Weave-workflow (voorstel)
+
+**Claude ↔ Weave (12/12, mentor-tip, bevestigd via zoekopdracht):** Weave-modellen zijn aan te sturen vanuit Claude via de **officiële Figma MCP-connector** (mcp.figma.com). Vereist: Weave-account gekoppeld aan Figma-account (Weave → Settings & Billing → Profile → Linked accounts), Figma-connector toegevoegd in Claude, en een betaald Weave-plan (Starter of hoger). Runs gebruiken Weave-credits.
+
 
 `Productfoto leverancier (referentie)` → `Achtergrond weg` → `Beeldmodel met referentie (Nano Banana Pro / GPT Image / Flux Kontext)` + `Prompt hieronder` → `Upscale naar 2K–4K` → `Export JPG 4:5`
 
