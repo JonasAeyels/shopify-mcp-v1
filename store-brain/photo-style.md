@@ -35,6 +35,9 @@ Foto 1–3 zijn verplicht, 4–5 zijn extra.
 - Per kleur apart draaien, met de foto van die kleur als referentie.
 - Vul in de prompts alleen de `[HAAKJES]` in.
 
+
+**Concrete nodes in Weave (getest met eigenaar, 12/12):** Import/Upload (leveranciersfoto) → **Gemini Nano Banana 3** (image-ingang) + **Prompt** (prompt-ingang) → (Upscale) → **Output**. Instellingen: 4:5, 2K. **Niet** "Replace Background" gebruiken (zet enkel het product op een andere achtergrond, geen model). De node-lijst scrollt; gebruik het zoekvak. Weave-account startte met 100 credits.
+
 ## 4. Prompts (Engels, kopiëren en invullen)
 
 ### 4.1 Studio – vooraanzicht op model
