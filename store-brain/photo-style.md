@@ -37,6 +37,18 @@ Voordelen: geen AI-gezicht (grootste bron van AI-look), geen vast model/gezicht 
 Promptregel: "cropped just below the eyes / framed from the lips down, eyes out of frame".
 (Gecheckt: Pirloni en Maendonati tonen op de hoofdfoto wél volledige gezichten, maar snijden af bij detail- en pose-shots. Luca Faloni-beelden kon ik niet laden (storyblok-host geblokkeerd).)
 
+### 2a-bis. Kadrering-norm (voorbeeld eigenaar: lichtblauwe kabeltrui, 12/12)
+Eigenaar: "de mond is ook nog te AI". Analyse voorbeeld:
+- **Bovenrand snijdt dóór de onderlip**: enkel onderkant lip + kin + hals zichtbaar. Geen neus, geen volledige mond.
+- **Gladgeschoren**, jong (25–32), mat natuurlijke huid met lichte oneffenheden — geen stoppelbaard (stoppels ogen snel AI).
+- **Losse, asymmetrische pose**: bovenlichaam licht gedraaid (±10–15°), één hand in de broekzak, andere arm hangt los met licht gebogen elleboog. Nooit beide armen recht naast het lichaam (= etalagepop).
+- **Strak kader**: trui vult ±75% van de breedte; schouders/ellebogen raken bijna de zijranden; onderrand halverwege dij.
+- Trui valt **op de heup**, zoom net over de broekband; natuurlijke plooien bij oksel en elleboog.
+- Broek: **ecru/gebroken wit, met bandplooi** (pleated) — rustig contrast.
+- Achtergrond: effen licht koelgrijs, heel lichte verloop, zacht frontaal licht, nauwelijks schaduw.
+- Kleuren licht gedempt (geen verzadiging/HDR), editorial-catalogus.
+Promptregel: "top edge of the frame cuts through the lower lip, nose and eyes out of frame, clean-shaven chin".
+
 ## 2b. Altijd referentiebeelden van modellen (mentor-regel, 12/12)
 
 Mentor: "telkens image references van modellen, anders wordt het te AI". → Elke generatie krijgt naast de productfoto **ook een of meer echte foto's als referentie** voor pose, kadrering, licht en huid.

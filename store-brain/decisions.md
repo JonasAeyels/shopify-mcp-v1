@@ -176,3 +176,4 @@
 - 12/12: Mentor: altijd image references van (echte) modellen meegeven, anders te AI. → Regel §2b in photo-style.md: echte foto's als pose/licht-referentie + één vast model (rechten in orde), referentiebibliotheek in assets/refs/.
 - 12/12: Eigenaar: modelfoto's met **halve gezichten** (enkel kaaklijn, geen ogen) zoals de merken. → Standaard kadrering vanaf lippen/kin, ogen buiten beeld (photo-style.md §2a). Vast gezicht/model niet meer nodig.
 - 12/12: Eigenaar: productfoto-achtergrond **licht grijs zoals voorbeeld** (#EDEDEF), niet zand. Vraagt 1 testfoto.
+- 12/12: Eigenaar: mond nog te AI; voorbeeld gegeven (kabeltrui, kader snijdt door onderlip, gladgeschoren, hand in zak, licht gedraaid, ecru plooibroek). → Kadrering-norm §2a-bis in photo-style.md.
