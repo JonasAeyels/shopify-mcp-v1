@@ -22,3 +22,5 @@
 
 ## 2026-12-22
 - Eigenaar bouwt een **nieuwe store**, opnieuw fashion, en wil **binnen 2 weken launchen** (rond 5 januari 2027). Er is nog geen naam; naamkeuze loopt. Nog te bevestigen: verhouding tot UK Foxistore (aparte store of vervanging) en doelgroep.
+- **Eigenaar: de nieuwe store is herenmode.**
+- Shortlist namen (voorstel Claude, nog niet gekozen; .com niet geregistreerd op 22/12, merkenregisters nog niet gecheckt): Valdorini (favoriet Claude), Sartovelli, Orsovalli, Montesalvo, Morandieri.
