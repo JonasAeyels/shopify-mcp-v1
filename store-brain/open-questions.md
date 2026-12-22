@@ -8,3 +8,4 @@
 - [ ] Merknaam & stijl (quiet luxury, streetwear, ...)
 - [ ] Inspiratie-brands
 - [ ] Levertijden & retourbeleid
+- [ ] Nieuwe fashion store (launch rond 5 januari 2027): naam + domein, doelgroep, en verhouding tot UK Foxistore

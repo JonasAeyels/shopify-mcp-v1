@@ -19,3 +19,6 @@
 - **Eigenaar: app 'claude agent' krijgt volledige toegang** — de agent wordt voor alles in Shopify gebruikt. Nieuwe versie met (bijna) alle Admin API-scopes; scopes die speciale goedkeuring vragen (read_all_orders, Shopify Payments, gift cards/users = Plus) voorlopig niet.
 - Versie met volledige scopes vrijgegeven + goedgekeurd + redeploy (eigenaar). Token refresh blijft `400 invalid_request` → resterende oorzaken: ID/secret-combinatie of app en store niet in dezelfde Shopify-organisatie. Volledige foutomschrijving uit log nodig.
 - Railway-log knipt de Shopify-foutpagina af na 500 tekens (uitleg valt weg). `server.py` aangepast: token-fout toont nu de leesbare Shopify-reden rechtstreeks in de tool-output (HTML/JSON → tekst). Moet nog naar main voor Railway-deploy.
+
+## 2026-12-22
+- Eigenaar bouwt een **nieuwe store**, opnieuw fashion, en wil **binnen 2 weken launchen** (rond 5 januari 2027). Er is nog geen naam; naamkeuze loopt. Nog te bevestigen: verhouding tot UK Foxistore (aparte store of vervanging) en doelgroep.
