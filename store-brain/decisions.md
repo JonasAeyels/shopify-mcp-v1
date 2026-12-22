@@ -29,3 +29,4 @@
 - **Eigenaar: stijl van Valdorini is quiet luxury.**
 - **Eigenaar: doelgroep van Valdorini is mannen van 35 tot 55 jaar.**
 - **Eigenaar: Valdorini lanceert eerst in het VK.** Gevolg: hoofdvaluta GBP, taal Engels.
+- **Eigenaar: Valdorini lanceert met een volledige garderobe** (knitwear, jassen, hemden, broeken, schoenen), niet enkel knitwear en jassen.

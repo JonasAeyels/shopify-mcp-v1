@@ -21,4 +21,5 @@
 ## Valdorini (nieuwe herenmode store)
 - Aparte, nieuwe Shopify-store, los van UK Foxistore (beslissing eigenaar 22/12/2026). Launch rond 5 januari 2027.
 - Startmarkt: **VK** (hoofdvaluta GBP, taal Engels).
+- Assortiment bij launch: **volledige garderobe** (knitwear, jassen, hemden, broeken, schoenen).
 - Nog te doen: store aanmaken, domein koppelen, MCP-koppeling opzetten.
