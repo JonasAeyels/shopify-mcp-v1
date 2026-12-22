@@ -10,3 +10,4 @@
 
 ## Naam & identiteit
 - Werknaam: Foxistore (definitieve merknaam nog te bevestigen)
+- Nieuwe herenmode store: **Valdorini** (gekozen door eigenaar 22/12/2026; merkcheck EUIPO/UKIPO en domeinaankoop nog te doen)
