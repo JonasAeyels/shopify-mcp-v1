@@ -6,7 +6,7 @@
 - Inspiratie halen bij grote fashion brands voor: color swatches, size charts, productpagina's, branding-details.
 
 ## Positionering / doelgroep
-- Nieuwe store (launch rond 5 januari 2027): **herenmode**, stijl **quiet luxury**. Leeftijd nog in te vullen.
+- Nieuwe store (launch rond 5 januari 2027): **herenmode**, stijl **quiet luxury**. Doelgroep: **mannen van 35 tot 55 jaar**.
 
 ## Naam & identiteit
 - Werknaam: Foxistore (definitieve merknaam nog te bevestigen)
