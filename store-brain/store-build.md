@@ -17,3 +17,7 @@
 - Color swatches in brand-stijl
 - Size charts in brand-stijl
 - Alles wat een store "brand-waardig" maakt
+
+## Valdorini (nieuwe herenmode store)
+- Aparte, nieuwe Shopify-store, los van UK Foxistore (beslissing eigenaar 22/12/2026). Launch rond 5 januari 2027.
+- Nog te doen: store aanmaken, domein koppelen, MCP-koppeling opzetten.
