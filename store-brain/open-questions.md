@@ -8,4 +8,4 @@
 - [ ] Merknaam & stijl (quiet luxury, streetwear, ...)
 - [ ] Inspiratie-brands
 - [ ] Levertijden & retourbeleid
-- [ ] Nieuwe fashion store (launch rond 5 januari 2027): merkcheck + domein kopen (naam: Valdorini), leeftijd en stijl (herenmode staat vast) (wordt een aparte store, los van UK Foxistore)
+- [ ] Nieuwe fashion store (launch rond 5 januari 2027): merkcheck + domein kopen (naam: Valdorini), leeftijd doelgroep (herenmode, quiet luxury staat vast) (wordt een aparte store, los van UK Foxistore)

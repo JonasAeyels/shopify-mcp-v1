@@ -26,3 +26,4 @@
 - Shortlist namen (voorstel Claude, nog niet gekozen; .com niet geregistreerd op 22/12, merkenregisters nog niet gecheckt): Valdorini (favoriet Claude), Sartovelli, Orsovalli, Montesalvo, Morandieri.
 - **Eigenaar kiest de naam Valdorini** voor de nieuwe herenmode store. Nog te doen door eigenaar: check bij EUIPO + UKIPO, daarna valdorini.com kopen en Instagram-naam vastleggen.
 - **Eigenaar: Valdorini wordt een aparte, nieuwe Shopify-store**, los van UK Foxistore. Er is nog geen MCP-koppeling voor de nieuwe store.
+- **Eigenaar: stijl van Valdorini is quiet luxury.**
