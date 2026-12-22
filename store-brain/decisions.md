@@ -28,3 +28,4 @@
 - **Eigenaar: Valdorini wordt een aparte, nieuwe Shopify-store**, los van UK Foxistore. Er is nog geen MCP-koppeling voor de nieuwe store.
 - **Eigenaar: stijl van Valdorini is quiet luxury.**
 - **Eigenaar: doelgroep van Valdorini is mannen van 35 tot 55 jaar.**
+- **Eigenaar: Valdorini lanceert eerst in het VK.** Gevolg: hoofdvaluta GBP, taal Engels.
