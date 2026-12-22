@@ -31,3 +31,4 @@
 - **Eigenaar: Valdorini lanceert eerst in het VK.** Gevolg: hoofdvaluta GBP, taal Engels.
 - **Eigenaar: Valdorini lanceert met een volledige garderobe** (knitwear, jassen, hemden, broeken, schoenen), niet enkel knitwear en jassen.
 - **Eigenaar: Valdorini krijgt middenklasse prijzen** (niet premium). Richtprijzen (voorstel Claude, nog te toetsen aan inkoop): knitwear £70–110, jassen/overshirts £120–200, hemden £55–80, broeken £65–95, schoenen £100–140. Voorstel aantal: 18 producten (6/4/3/3/2).
+- Productlijst met inkoopprijzen voor Valdorini is er nog niet; eigenaar moet die nog opvragen bij de leverancier.
